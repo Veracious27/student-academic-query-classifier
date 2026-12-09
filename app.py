@@ -26,7 +26,8 @@ current_page = st.query_params.get("page", "home").lower()
 if current_page not in {"home", "how", "about"}:
     current_page = "home"
 
-MODEL_PATH = "models/distilbert"
+MODEL_ID = "Muola27/tripple-intel-distilbert"
+HF_TOKEN = st.secrets["HF_TOKEN"]
 
 # These are the seven classes used by the project.
 # The model's saved id2label mapping is used first for predictions.
@@ -54,8 +55,15 @@ DISPLAY_CATEGORIES = [
 
 @st.cache_resource
 def load_model():
-    tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH)
-    model = AutoModelForSequenceClassification.from_pretrained(MODEL_PATH)
+    tokenizer = AutoTokenizer.from_pretrained(
+        MODEL_ID,
+        token=HF_TOKEN
+    )
+
+    model = AutoModelForSequenceClassification.from_pretrained(
+        MODEL_ID,
+        token=HF_TOKEN
+    )
 
     # The project is being run on CPU unless CUDA is available.
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -63,7 +71,6 @@ def load_model():
     model.eval()
 
     return tokenizer, model, device
-
 
 def classify_query(text):
     tokenizer, model, device = load_model()
@@ -753,7 +760,7 @@ if current_page == "home":
             except Exception as error:
                 st.error(
                     "The query could not be classified. Confirm that your trained "
-                    f"model exists in '{MODEL_PATH}'. Details: {error}"
+                    f"Hugging Face model '{MODEL_ID}'. Details: {error}"
                 )
 
 
