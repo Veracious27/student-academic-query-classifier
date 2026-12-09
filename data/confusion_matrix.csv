@@ -1,0 +1,8 @@
+,Academic Support,Accommodation,Admissions,Examinations,Fees,ICT Support,Registration
+Academic Support,120,0,0,0,0,0,0
+Accommodation,0,120,0,0,0,0,0
+Admissions,0,0,120,0,0,0,0
+Examinations,0,0,0,119,0,0,1
+Fees,0,0,0,0,120,0,0
+ICT Support,0,0,0,0,0,120,0
+Registration,0,0,0,0,0,0,120

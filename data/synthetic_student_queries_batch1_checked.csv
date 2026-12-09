@@ -1,0 +1,697 @@
+﻿query,category,source_type,anonymized,label_verified,review_notes
+Where can I get guidance on completing my assignment?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: assignment guidance
+I am struggling with an assignment and need academic support.,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: assignment guidance
+Which office helps students who need help understanding coursework?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: assignment guidance
+Can someone explain where I should go for help with my coursework?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: assignment guidance
+Who can I contact for support with an academic assignment?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: assignment guidance
+Is peer tutoring available for students who are finding a unit difficult?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: tutoring
+How do I arrange a tutoring session for a challenging subject?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: tutoring
+Where can I find a tutor to help me understand this topic?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: tutoring
+Does the university offer extra academic lessons?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: tutoring
+Can I get academic tutoring outside normal lecture hours?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: tutoring
+How do I book an appointment with an academic adviser?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic advising
+Who can advise me on planning my academic studies?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic advising
+I need guidance on choosing the right academic path.,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic advising
+Where can I speak to someone about my academic progress?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic advising
+Is there an office that provides academic counselling?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic advising
+Where can I access learning materials for my unit?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: course materials
+My lecturer has not shared the course notes; where should I ask?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: course materials
+How do students obtain reading materials for a course?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: course materials
+Where can I find recommended textbooks for my unit?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: course materials
+Can the department help me access missing lecture materials?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: course materials
+Are there workshops on effective study techniques?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: study skills
+I need help improving how I prepare for examinations.,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: study skills
+Where can I learn better time management for my studies?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: study skills
+Does the university offer guidance on academic writing?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: study skills
+Can I get advice on taking notes and revising effectively?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: study skills
+Where can I get guidance on developing a research proposal?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: research support
+Who helps students with research methodology questions?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: research support
+I need support with structuring my undergraduate research project.,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: research support
+Is there academic guidance for students writing dissertations?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: research support
+Where can I ask questions about referencing in my research?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: research support
+I am having trouble keeping up with my coursework; who can help?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic difficulty
+What support is available if I am performing poorly in a unit?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic difficulty
+I am finding one of my subjects difficult and need assistance.,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic difficulty
+Who should I approach when I repeatedly fail to understand a topic?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic difficulty
+Can I request academic support because I am falling behind?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic difficulty
+When are lecturers available for academic consultations?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: consultation
+How can I arrange a meeting with my lecturer about a topic?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: consultation
+Where do I find the consultation schedule for my department?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: consultation
+Can I speak to a lecturer outside class for clarification?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: consultation
+How do I request an academic consultation?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: consultation
+How do I get help using library academic resources?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: library learning
+Who can show me how to find scholarly journal articles?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: library learning
+Where can I learn to use the university library catalogue?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: library learning
+Does the library provide research skills support?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: library learning
+Can a librarian help me locate sources for an assignment?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: library learning
+Where can I get feedback on my academic writing skills?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic writing
+Is there support for improving my essay structure?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic writing
+Who can guide me on proper academic referencing?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic writing
+Can I get help understanding how to write a literature review?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic writing
+Where can I learn how to avoid plagiarism in my assignments?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic writing
+I missed several lectures and need help catching up academically.,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: missed learning
+Who can guide me on topics covered while I was absent?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: missed learning
+How should I catch up with missed coursework?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: missed learning
+Can I get academic assistance after missing classes?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: missed learning
+Where do I ask for help with missed lecture content?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: missed learning
+I do not understand the concepts taught in one of my units.,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: unit understanding
+Where can I ask questions about a difficult lecture topic?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: unit understanding
+Can someone help me understand the practical part of my unit?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: unit understanding
+How do I get clarification on a topic discussed in class?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: unit understanding
+Who can explain course concepts that I have not understood?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: unit understanding
+How can I get guidance on completing a group academic project?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: group work
+Who can advise us when our group assignment is unclear?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: group work
+Where should students seek help with group coursework?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: group work
+Can our group arrange an academic consultation?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: group work
+Who helps students resolve academic questions about group projects?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: group work
+Where can I get help understanding the academic calendar?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic calendar guidance
+I am unsure about the academic dates for this semester; who can guide me?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic calendar guidance
+Who explains the academic timetable and semester milestones?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic calendar guidance
+Can someone clarify the dates for teaching and revision?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic calendar guidance
+Where do I ask questions about the academic schedule?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic calendar guidance
+Where can I get help understanding a practical lesson?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: practical learning
+I need guidance on completing a laboratory report.,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: practical learning
+Who can explain the practical requirements for my unit?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: practical learning
+How do I get support with a fieldwork assignment?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: practical learning
+Can I get academic assistance with a practical project?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: practical learning
+Who can guide me on accessing online learning materials for a unit?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: online learning
+I need help understanding the online learning activities for my course.,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: online learning
+Where can I ask about academic content on the e-learning platform?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: online learning
+How do I get support when I cannot follow an online lesson?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: online learning
+Is academic help available for students taking online units?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: online learning
+Can someone explain the feedback I received on my assignment?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: feedback
+Who should I approach if I do not understand my coursework marks?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: feedback
+How can I request clarification about lecturer feedback?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: feedback
+Where do I get guidance on improving after an assignment assessment?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: feedback
+Can my lecturer explain how I can improve my academic work?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: feedback
+I need advice about planning my remaining units.,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic progression advice
+Who can explain the academic requirements for progressing to the next year?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic progression advice
+Where can I get guidance on my study plan?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic progression advice
+Can an academic adviser help me plan my semester workload?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic progression advice
+Who should I consult about my academic progression requirements?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: academic progression advice
+How can I request learning support for a condition affecting my studies?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: special learning support
+Who can discuss learning accommodations with me?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: special learning support
+Where do I ask about academic support for additional learning needs?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: special learning support
+Is there a university office that coordinates learning support?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: special learning support
+How can I discuss adjustments that would help me study?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: special learning support
+I need academic assistance but I am not sure which office to visit.,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: general academic help
+Where do students go for general academic guidance?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: general academic help
+Can you direct me to the academic support office?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: general academic help
+Who handles general questions about learning and coursework?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: general academic help
+How do I access academic support services at the university?,Academic Support,synthetic,YES,pending_review,Synthetic example; intent: general academic help
+How do I apply for a university hostel room?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel application
+Where can I submit my accommodation application?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel application
+When does the student hostel application process open?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel application
+What steps are required to request campus accommodation?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel application
+Who handles applications for student residence?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel application
+How are hostel rooms allocated to students?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room allocation
+When will I know which room I have been assigned?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room allocation
+Where can I check my hostel room allocation?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room allocation
+Who confirms residence allocation for new students?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room allocation
+How do I find out whether I have been given a room?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room allocation
+How much is charged for university accommodation?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel fees
+Where can I get the current hostel fee rates?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel fees
+How do I pay for my allocated hostel room?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel fees
+Is accommodation payment made per semester?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel fees
+Who can explain the charges for campus residence?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel fees
+Are there any hostel rooms still available?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room availability
+How can I check whether campus accommodation has vacancies?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room availability
+Who confirms available rooms for continuing students?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room availability
+Is there space in the university hostels this semester?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room availability
+Where can I ask about vacant student rooms?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room availability
+Where can I get guidance on finding housing outside campus?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: off-campus housing
+Does the university share information about nearby student rentals?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: off-campus housing
+Who can advise me about off-campus accommodation?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: off-campus housing
+Are there approved landlords or housing contacts for students?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: off-campus housing
+Where can I find information about living near the university?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: off-campus housing
+How do I request a change of hostel room?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room change
+Can I move to another room within the residence?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room change
+Who handles requests to change allocated rooms?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room change
+What is the procedure for changing my hostel room?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room change
+Where do I submit a room transfer request?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: room change
+Who can help resolve a disagreement with my roommate?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: roommate issues
+Where should I report a problem involving a hostel roommate?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: roommate issues
+How do I request assistance with a room-sharing conflict?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: roommate issues
+Who handles student residence disputes?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: roommate issues
+Can the hostel office help with roommate concerns?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: roommate issues
+Where do I report a leaking tap in my hostel room?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel maintenance
+How can I request repair of a broken room door?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel maintenance
+Who handles maintenance complaints in student hostels?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel maintenance
+My hostel shower is not working; where should I report it?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel maintenance
+How do I report damaged facilities in my residence?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel maintenance
+Where can I read the student hostel rules?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel rules
+What are the residence regulations for visitors?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel rules
+Who explains the rules for staying in university accommodation?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel rules
+Are there guidelines about noise in the hostels?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel rules
+Where can I get a copy of the hostel regulations?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel rules
+What documents should I bring when checking into the hostel?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: check in
+When can allocated students move into their rooms?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: check in
+Where do I collect my hostel room key?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: check in
+What is the procedure for reporting to the residence?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: check in
+Who confirms hostel check-in arrangements?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: check in
+How do I check out of the hostel at the end of semester?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: check out
+Where do I return my room key when leaving residence?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: check out
+What clearance is required before leaving the hostel?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: check out
+Who inspects rooms during student check-out?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: check out
+When should residents vacate their rooms?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: check out
+Who should I contact about a security concern in the hostel?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel security
+Where do I report a missing item from my residence?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel security
+How are safety concerns in student hostels handled?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel security
+Who is responsible for residence security matters?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel security
+How can I report an unsafe hostel environment?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel security
+Who do I tell when water is unavailable in the hostel?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: water and electricity
+How do I report a power outage in my residence?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: water and electricity
+Is there a contact for water problems in student accommodation?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: water and electricity
+Where should residents report electricity faults?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: water and electricity
+Who handles utility interruptions in the hostels?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: water and electricity
+Is Wi-Fi available in the student hostels?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: internet in residence
+Who can help with internet access in my residence?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: internet in residence
+Where do I report a hostel network connection problem?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: internet in residence
+How do I connect to the residence Wi-Fi?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: internet in residence
+Is internet access provided in campus accommodation?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: internet in residence
+Who qualifies for university hostel accommodation?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: accommodation eligibility
+Are first-year students given priority for rooms?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: accommodation eligibility
+What are the requirements for applying for residence?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: accommodation eligibility
+Can continuing students apply for campus housing?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: accommodation eligibility
+Where can I check the accommodation eligibility rules?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: accommodation eligibility
+How can I request a room suited to my accessibility needs?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: special accommodation needs
+Who handles accommodation requests for students with disabilities?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: special accommodation needs
+Can I discuss a medical or accessibility need with the hostel office?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: special accommodation needs
+Where do I request an accessible residence room?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: special accommodation needs
+What is the process for special accommodation arrangements?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: special accommodation needs
+Where are the university student hostels located?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel location
+How do I get directions to the allocated residence?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel location
+Which office can show me the hostel location?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel location
+Where can I find a campus accommodation map?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel location
+How far are the student residences from lecture areas?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: hostel location
+What should I do if I will arrive after hostel check-in hours?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: late arrival
+Can I report late arrival to the residence office?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: late arrival
+Who should I notify if I cannot check in on the scheduled date?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: late arrival
+How are late hostel arrivals handled?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: late arrival
+Where do I request permission for late check-in?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: late arrival
+How do I ask about a refund for accommodation fees?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: accommodation refund
+Who handles hostel payment refund requests?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: accommodation refund
+What happens if I paid for a room but will not occupy it?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: accommodation refund
+Where can I submit an accommodation refund inquiry?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: accommodation refund
+Can I get guidance on cancelling a hostel booking and refund?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: accommodation refund
+Which office handles student accommodation questions?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: general accommodation
+Where can I get help with a hostel-related issue?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: general accommodation
+Who should I contact about campus residence services?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: general accommodation
+I have an accommodation question; which department can assist?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: general accommodation
+How do I reach the university accommodation office?,Accommodation,synthetic,YES,pending_review,Synthetic example; intent: general accommodation
+Where can I find the undergraduate application procedure?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application process
+What steps should I follow to submit an admission application?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application process
+Who guides applicants through the university application process?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application process
+How can I start an application for a university course?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application process
+What are the entry requirements for this degree programme?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: entry requirements
+Where can I check the minimum admission qualifications?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: entry requirements
+Which grades are needed to qualify for this course?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: entry requirements
+Who explains the requirements for joining the university?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: entry requirements
+How do I know whether I meet the programme entry criteria?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: entry requirements
+When is the deadline for submitting admission applications?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application deadline
+Where can I confirm the application closing date?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application deadline
+Are applications for the next intake still open?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application deadline
+Who can confirm the deadline for new applicants?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application deadline
+What is the last date to apply for admission?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application deadline
+How can I download my admission letter?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission letter
+Where do newly admitted students obtain their offer letter?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission letter
+My admission letter is not available; who should I contact?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission letter
+How do I get another copy of my admission letter?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission letter
+How do I check the status of my admission application?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application status
+Where can I see whether my application was successful?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application status
+Who can confirm if my admission application has been received?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application status
+My application status has not changed; where can I enquire?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application status
+How can I follow up on an admission decision?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application status
+How do I choose a programme when applying?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: course selection
+Can I apply for more than one degree programme?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: course selection
+Who can explain the courses available to new applicants?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: course selection
+Where can I compare the university programmes before applying?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: course selection
+How do I select my preferred course on the application form?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: course selection
+Which documents must I attach to my admission application?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: required documents
+Do I need to submit certified copies of my certificates?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: required documents
+Where can I find the list of admission documents?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: required documents
+What identification documents are needed for application?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: required documents
+Who can confirm the documents required from applicants?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: required documents
+When is the next student intake?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: intake dates
+Which months does the university admit new students?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: intake dates
+Where can I find the admission calendar?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: intake dates
+Are there several admission intakes in a year?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: intake dates
+Who confirms reporting dates for the next intake?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: intake dates
+How do international students apply for admission?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: international applicants
+Are there additional documents for applicants from outside Kenya?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: international applicants
+Who assists international applicants with admission requirements?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: international applicants
+Where can foreign applicants get application guidance?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: international applicants
+What is the admission process for a non-Kenyan student?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: international applicants
+Can I transfer to this university from another institution?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: transfer admission
+What documents are needed for an inter-university transfer?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: transfer admission
+Who assesses applications from transfer students?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: transfer admission
+How do I apply to join the university as a transfer student?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: transfer admission
+Where can I ask about credit transfer during admission?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: transfer admission
+How do I request to defer my admission?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: deferred admission
+Can I postpone joining after receiving an offer?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: deferred admission
+Who handles admission deferment requests?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: deferred admission
+What is the process for joining in a later intake?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: deferred admission
+Where do I submit a request to defer admission?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: deferred admission
+How do I accept the offer of admission?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission acceptance
+Where do I confirm that I will take up my place?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission acceptance
+Is there an online process for accepting an admission offer?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission acceptance
+Who can explain the steps after receiving an offer letter?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission acceptance
+How do I confirm my intention to join the university?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission acceptance
+Can I request a different programme before reporting?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: course change before joining
+How do I ask to change the course on my admission offer?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: course change before joining
+Who handles programme change requests from new students?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: course change before joining
+Is it possible to revise my course choice after admission?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: course change before joining
+Where do I submit a request to change my admitted programme?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: course change before joining
+How are qualifications from another country assessed for admission?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: recognition of qualifications
+Who verifies certificates submitted by applicants?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: recognition of qualifications
+Where can I ask whether my diploma qualifies me for entry?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: recognition of qualifications
+Does the university recognise qualifications from other institutions?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: recognition of qualifications
+How do I confirm equivalence of my previous qualification?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: recognition of qualifications
+Is there an application fee for admission?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application payment
+How do I pay the admission application fee?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application payment
+Where can I confirm whether my application payment was received?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application payment
+What should I do if the application fee payment fails?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application payment
+Who handles questions about admission application charges?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: application payment
+I submitted an application but forgot an attachment; what should I do?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: missing application details
+How can I correct information on my admission application?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: missing application details
+Who can help if I entered the wrong details as an applicant?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: missing application details
+Can I update my application after submission?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: missing application details
+Where do I report an error in my admission form?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: missing application details
+Where is the online admission application portal?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission portal
+I cannot create an applicant account; who can help?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission portal
+How do I reset my admission portal password?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission portal
+The application portal is not loading; where do I report it?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission portal
+Who supports applicants using the online application system?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: admission portal
+What should newly admitted students bring when reporting?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: reporting requirements
+Where can I find the joining instructions?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: reporting requirements
+What is required on the first day of reporting?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: reporting requirements
+Who explains the admission reporting procedure?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: reporting requirements
+How do I confirm the date and venue for reporting?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: reporting requirements
+What are the requirements for postgraduate admission?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: postgraduate admission
+How do I apply for a master's programme?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: postgraduate admission
+Who handles doctoral programme applications?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: postgraduate admission
+Where can I find postgraduate admission guidelines?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: postgraduate admission
+Are postgraduate application dates different from undergraduate dates?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: postgraduate admission
+Which office handles questions from prospective students?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: general admissions
+Where can I get help with an admission inquiry?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: general admissions
+Who should I contact about joining the university?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: general admissions
+I need information about becoming a student; where do I ask?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: general admissions
+How can I reach the admissions office?,Admissions,synthetic,YES,pending_review,Synthetic example; intent: general admissions
+Where can I download the examination timetable?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam timetable
+When will the semester examination schedule be published?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam timetable
+How do I confirm the date of my unit examination?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam timetable
+Who can help me find the exam timetable?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam timetable
+Has the examination timetable been released?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam timetable
+When will examination results be released?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam results
+Where can I check my examination results?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam results
+How do I access my end-of-semester marks?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam results
+My results are missing from the portal; who should I contact?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam results
+Who confirms the publication date for exam results?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam results
+One of my unit marks is not showing; what should I do?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: missing marks
+How do I report a missing examination mark?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: missing marks
+Who follows up on marks that have not been uploaded?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: missing marks
+My continuous assessment mark is missing; where do I enquire?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: missing marks
+Where can I report an incomplete result?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: missing marks
+What is the procedure for requesting an examination remark?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: remark request
+How do I appeal a mark that I believe is incorrect?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: remark request
+Where do I submit a request for a paper review?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: remark request
+Who handles examination remark applications?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: remark request
+Is there a deadline for requesting a remark?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: remark request
+How do I confirm that I am registered for examinations?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam registration
+Where can I check my exam registration status?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam registration
+Who helps with a unit missing from my examination card?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam registration
+What should I do if my name is absent from the exam list?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam registration
+How do I correct an error on my examination registration?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam registration
+Where can I find the venue for my examination?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam venue
+How do I confirm the room assigned for my paper?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam venue
+Who provides information about examination halls?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam venue
+My exam venue is not listed; where should I ask?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam venue
+Where will my unit examination take place?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam venue
+What identification should I bring to the examination room?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam rules
+Where can I read the university examination regulations?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam rules
+Are calculators allowed during this paper?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam rules
+Who explains the rules for sitting university examinations?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam rules
+What items are prohibited in the examination room?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam rules
+What should I do if I miss an examination due to illness?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: missed examination
+How do I report that I was unable to sit a paper?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: missed examination
+Who handles applications for a special examination?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: missed examination
+Where can I ask about a missed examination?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: missed examination
+What documents are needed when reporting an absence from an exam?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: missed examination
+How do I find out whether I have a supplementary examination?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: supplementary exams
+When are supplementary examinations scheduled?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: supplementary exams
+Where can I get the rules for supplementary papers?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: supplementary exams
+Who confirms eligibility for a supplementary examination?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: supplementary exams
+How do I register for a supplementary exam?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: supplementary exams
+Who approves requests for special examinations?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: special exams
+Where can I find the special exam application form?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: special exams
+What is the process for sitting a special paper?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: special exams
+Can I ask about the date of a special examination?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: special exams
+How do I download my examination card?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam card
+My exam card has incorrect unit details; who can correct it?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam card
+Where can I print the examination card?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam card
+What should I do if my examination card is unavailable?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam card
+Who issues examination cards to students?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam card
+Two of my examinations are scheduled at the same time; who should I tell?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam clash
+How do I report a clash in the examination timetable?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam clash
+Who resolves examination schedule conflicts?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam clash
+What should I do when two papers overlap?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam clash
+Where can I request help with an exam timetable clash?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam clash
+Has the university postponed any examinations?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam postponement
+Where can I confirm a change to an examination date?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam postponement
+Who announces examination postponements?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam postponement
+How will students be informed if a paper is rescheduled?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam postponement
+Where can I ask whether an exam date has changed?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam postponement
+Where can I read the rules on examination misconduct?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: academic misconduct process
+What is the procedure if a student is accused of exam malpractice?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: academic misconduct process
+Who explains the examination disciplinary process?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: academic misconduct process
+How can I get information about an examination misconduct case?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: academic misconduct process
+Where are examination irregularity procedures explained?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: academic misconduct process
+How do I request an official academic transcript?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: transcripts
+Where can I collect my examination transcript?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: transcripts
+Who handles transcript requests?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: transcripts
+Can I get a transcript showing completed units?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: transcripts
+What is the process for obtaining my academic record?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: transcripts
+How do I confirm that all my examination results are complete before graduation?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: graduation clearance exams
+Who checks outstanding examination results for finalists?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: graduation clearance exams
+Where can I ask about missing marks affecting graduation clearance?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: graduation clearance exams
+How do I verify completion of my academic results?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: graduation clearance exams
+Who handles examination queries from students nearing graduation?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: graduation clearance exams
+Where can I find guidance on examination preparation?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam preparation
+Are revision sessions arranged before examinations?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam preparation
+Who can advise me on the examination format for a unit?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam preparation
+Where can I get past examination papers if they are available?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam preparation
+How do I find out the topics covered in an upcoming paper?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam preparation
+What should I do if my examination paper has a printing error?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam paper issue
+Who do I alert if a question is missing from the paper?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam paper issue
+How do I report an issue with an examination question paper?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam paper issue
+Who handles problems with examination papers during a sitting?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam paper issue
+Where should I report an incorrect unit code on an exam paper?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam paper issue
+How early should I arrive for a university examination?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam attendance
+What happens if I arrive late to an examination?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam attendance
+Who can explain examination attendance requirements?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam attendance
+Where can I ask about signing the examination attendance register?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam attendance
+What is the procedure if my name is missing from the attendance list?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: exam attendance
+Which office handles examination inquiries?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: general examinations
+Where can I get help with an examination issue?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: general examinations
+Who should I contact about university examinations?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: general examinations
+I have a question about exams; which office can assist?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: general examinations
+How do I reach the examinations office?,Examinations,synthetic,YES,pending_review,Synthetic example; intent: general examinations
+How can I check my current fee balance?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee balance
+Where do I view the amount I still owe?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee balance
+Who can confirm my outstanding university fees?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee balance
+How do I obtain an updated fee balance?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee balance
+My student account shows an amount due; where can I get clarification?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee balance
+Where can I request a detailed student fee statement?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee statement
+My fee statement is not appearing on the portal; who can help?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee statement
+How can I get a breakdown of charges on my account?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee statement
+Who issues official fee statements?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee statement
+I paid my fees but the payment has not reflected; what should I do?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment confirmation
+How long does it take for a fee payment to appear on my account?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment confirmation
+Who can confirm receipt of my university payment?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment confirmation
+Where do I report a payment that is not showing?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment confirmation
+How can I verify that my fees were received?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment confirmation
+Which methods can I use to pay university fees?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment methods
+Where can I find the official fee payment instructions?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment methods
+Can I pay fees through the university bank account?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment methods
+Who explains the accepted student fee payment options?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment methods
+How do I make a fee payment correctly?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment methods
+Where can I download the fee structure for my programme?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee structure
+How much are the fees for my course this semester?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee structure
+Who provides the current university fee schedule?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee structure
+How can I find the charges for each academic year?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee structure
+Where can I get an official breakdown of programme fees?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee structure
+When is the deadline for paying semester fees?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment deadline
+Where can I confirm the fee payment due date?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment deadline
+Are there penalties for paying fees after the deadline?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment deadline
+Who can clarify the university fee payment deadlines?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment deadline
+What date should I complete my fee payment by?,Fees,synthetic,YES,pending_review,Synthetic example; intent: payment deadline
+Can I pay my university fees in instalments?,Fees,synthetic,YES,pending_review,Synthetic example; intent: installment plan
+How do I request permission to pay fees in parts?,Fees,synthetic,YES,pending_review,Synthetic example; intent: installment plan
+Who handles fee payment arrangement requests?,Fees,synthetic,YES,pending_review,Synthetic example; intent: installment plan
+Is there an approved instalment plan for students?,Fees,synthetic,YES,pending_review,Synthetic example; intent: installment plan
+Where can I ask about paying fees over several months?,Fees,synthetic,YES,pending_review,Synthetic example; intent: installment plan
+Where can I get information about university scholarships?,Fees,synthetic,YES,pending_review,Synthetic example; intent: scholarships and bursaries
+How do I apply for a student bursary?,Fees,synthetic,YES,pending_review,Synthetic example; intent: scholarships and bursaries
+Who handles questions about financial assistance?,Fees,synthetic,YES,pending_review,Synthetic example; intent: scholarships and bursaries
+Are there scholarships available for continuing students?,Fees,synthetic,YES,pending_review,Synthetic example; intent: scholarships and bursaries
+Where can I check the requirements for a bursary?,Fees,synthetic,YES,pending_review,Synthetic example; intent: scholarships and bursaries
+How do I confirm whether my HELB funds have been received?,Fees,synthetic,YES,pending_review,Synthetic example; intent: HELB funding
+Who can help me with a HELB disbursement inquiry?,Fees,synthetic,YES,pending_review,Synthetic example; intent: HELB funding
+My loan has not reflected on my fee account; where do I ask?,Fees,synthetic,YES,pending_review,Synthetic example; intent: HELB funding
+How are student loan payments reflected in university accounts?,Fees,synthetic,YES,pending_review,Synthetic example; intent: HELB funding
+Where can I get guidance about HELB fee allocation?,Fees,synthetic,YES,pending_review,Synthetic example; intent: HELB funding
+How can my sponsor pay my university fees?,Fees,synthetic,YES,pending_review,Synthetic example; intent: sponsor payment
+Where should an organisation send sponsored student fees?,Fees,synthetic,YES,pending_review,Synthetic example; intent: sponsor payment
+Who confirms payments made by a sponsor?,Fees,synthetic,YES,pending_review,Synthetic example; intent: sponsor payment
+How do I check whether my sponsor's payment was allocated?,Fees,synthetic,YES,pending_review,Synthetic example; intent: sponsor payment
+What details does a sponsor need when paying my fees?,Fees,synthetic,YES,pending_review,Synthetic example; intent: sponsor payment
+My fee account has a credit balance; what does it mean?,Fees,synthetic,YES,pending_review,Synthetic example; intent: overpayment
+How do I ask about an overpayment on my student account?,Fees,synthetic,YES,pending_review,Synthetic example; intent: overpayment
+Who handles excess fee payment inquiries?,Fees,synthetic,YES,pending_review,Synthetic example; intent: overpayment
+I may have paid more than required; where can I confirm?,Fees,synthetic,YES,pending_review,Synthetic example; intent: overpayment
+What happens when a student pays more fees than the amount due?,Fees,synthetic,YES,pending_review,Synthetic example; intent: overpayment
+How do I apply for a refund of excess fees?,Fees,synthetic,YES,pending_review,Synthetic example; intent: refund
+Who processes student fee refund requests?,Fees,synthetic,YES,pending_review,Synthetic example; intent: refund
+What documents are needed for a fee refund?,Fees,synthetic,YES,pending_review,Synthetic example; intent: refund
+Where can I follow up on a pending fee refund?,Fees,synthetic,YES,pending_review,Synthetic example; intent: refund
+How can I request reimbursement for a duplicate fee payment?,Fees,synthetic,YES,pending_review,Synthetic example; intent: refund
+My payment was posted to the wrong fee account; how can it be corrected?,Fees,synthetic,YES,pending_review,Synthetic example; intent: wrong account allocation
+Who handles a payment allocated to the wrong student?,Fees,synthetic,YES,pending_review,Synthetic example; intent: wrong account allocation
+How do I report an incorrect fee transaction?,Fees,synthetic,YES,pending_review,Synthetic example; intent: wrong account allocation
+My account shows a payment for a different semester; where do I ask?,Fees,synthetic,YES,pending_review,Synthetic example; intent: wrong account allocation
+Can the finance office correct a wrongly allocated payment?,Fees,synthetic,YES,pending_review,Synthetic example; intent: wrong account allocation
+How do I obtain fee clearance?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee clearance
+Where can I confirm whether my account is financially cleared?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee clearance
+Who issues fee clearance confirmation?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee clearance
+What must I pay before I can receive financial clearance?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee clearance
+How do I check outstanding charges before clearance?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee clearance
+My student portal says I have a fee restriction; who can explain it?,Fees,synthetic,YES,pending_review,Synthetic example; intent: registration blocked by fees
+Why is a fee balance preventing me from completing a process?,Fees,synthetic,YES,pending_review,Synthetic example; intent: registration blocked by fees
+Who handles financial holds on student accounts?,Fees,synthetic,YES,pending_review,Synthetic example; intent: registration blocked by fees
+How can I resolve a fee-related restriction on my account?,Fees,synthetic,YES,pending_review,Synthetic example; intent: registration blocked by fees
+Where do I ask about a registration block caused by fees?,Fees,synthetic,YES,pending_review,Synthetic example; intent: registration blocked by fees
+The amount on my fee statement differs from the fee structure; who can check it?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee discrepancy
+How do I dispute a charge on my student account?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee discrepancy
+Who explains unexpected charges on university fees?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee discrepancy
+My account total looks incorrect; where should I report it?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee discrepancy
+Can someone review a fee calculation on my statement?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee discrepancy
+How do I get an official receipt after paying fees?,Fees,synthetic,YES,pending_review,Synthetic example; intent: receipt
+Where can I download my university payment receipt?,Fees,synthetic,YES,pending_review,Synthetic example; intent: receipt
+My payment receipt is missing; who can issue another copy?,Fees,synthetic,YES,pending_review,Synthetic example; intent: receipt
+Who confirms the receipt for a bank deposit?,Fees,synthetic,YES,pending_review,Synthetic example; intent: receipt
+How can I obtain proof of fee payment?,Fees,synthetic,YES,pending_review,Synthetic example; intent: receipt
+How do I check the amount my sponsor has paid?,Fees,synthetic,YES,pending_review,Synthetic example; intent: sponsored student account
+Where can I ask about an outstanding balance under sponsorship?,Fees,synthetic,YES,pending_review,Synthetic example; intent: sponsored student account
+Who updates fee accounts for sponsored students?,Fees,synthetic,YES,pending_review,Synthetic example; intent: sponsored student account
+My sponsor says payment was sent but it is not showing; who can check?,Fees,synthetic,YES,pending_review,Synthetic example; intent: sponsored student account
+How can I confirm the fees covered by my sponsorship?,Fees,synthetic,YES,pending_review,Synthetic example; intent: sponsored student account
+Where can I read the university fee payment policy?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee policy
+What are the rules for fee refunds and adjustments?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee policy
+Who explains financial regulations for students?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee policy
+Where can I find information about penalties on overdue fees?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee policy
+Can I get a copy of the student fees policy?,Fees,synthetic,YES,pending_review,Synthetic example; intent: fee policy
+Which office handles student fee inquiries?,Fees,synthetic,YES,pending_review,Synthetic example; intent: general fees
+Where can I get help with a university fee issue?,Fees,synthetic,YES,pending_review,Synthetic example; intent: general fees
+Who should I contact about my student account charges?,Fees,synthetic,YES,pending_review,Synthetic example; intent: general fees
+I have a question about fees; which department can assist?,Fees,synthetic,YES,pending_review,Synthetic example; intent: general fees
+How do I reach the finance office about student fees?,Fees,synthetic,YES,pending_review,Synthetic example; intent: general fees
+I cannot log in to the student portal; who can help?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: portal login
+My student portal keeps rejecting my password; what should I do?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: portal login
+Where do I report a problem signing in to my account?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: portal login
+The portal says my login details are invalid; how can I get support?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: portal login
+Who handles student portal access problems?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: portal login
+How do I reset my student portal password?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: password reset
+I have forgotten my university account password; where do I get help?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: password reset
+Who can assist me with changing a forgotten password?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: password reset
+Where is the password recovery option for student accounts?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: password reset
+How do I regain access after forgetting my login password?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: password reset
+How do I activate my university student account?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: account activation
+My student account has not been activated; who should I contact?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: account activation
+Where can I get help with first-time account activation?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: account activation
+What steps are needed to activate my portal profile?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: account activation
+Who supports new students setting up their university accounts?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: account activation
+The student portal displays an error when I open it; where do I report it?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: portal error
+Why does the portal keep showing a technical error?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: portal error
+Who can investigate an error message on my student account?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: portal error
+The portal page is blank; how do I get technical help?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: portal error
+Where should I send a screenshot of a portal error?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: portal error
+I cannot access the e-learning platform; who can assist?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: e-learning access
+How do I log in to the university learning system?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: e-learning access
+My online classroom is missing from the e-learning page; where do I ask?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: e-learning access
+Who supports students with access to online learning systems?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: e-learning access
+Where can I report an e-learning account problem?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: e-learning access
+How do I connect my laptop to campus Wi-Fi?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: Wi-Fi
+The university Wi-Fi keeps disconnecting; who can help?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: Wi-Fi
+Where do I report a weak wireless connection on campus?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: Wi-Fi
+What are the steps for joining the student Wi-Fi network?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: Wi-Fi
+Who handles campus internet access problems?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: Wi-Fi
+How do I access my university email account?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: university email
+My student email is not receiving messages; where can I get help?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: university email
+Who can reset access to my institutional email?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: university email
+How do I set up university email on my phone?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: university email
+Where do I report a problem sending email from my student account?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: university email
+Where can I get approved software for my coursework?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: software installation
+Who can help me install university-provided software?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: software installation
+Is there a student licence for the software used in my course?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: software installation
+How do I request help installing academic software?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: software installation
+Where can I ask about software access for students?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: software installation
+What are the operating hours of the university computer labs?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: computer lab
+Where can I report a computer that is not working in the lab?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: computer lab
+Who manages student computer laboratory access?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: computer lab
+How do I book a computer lab workstation?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: computer lab
+Where can I get help using a university lab computer?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: computer lab
+How do I print a document using university facilities?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: printing and scanning
+Where can students get help with scanning documents?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: printing and scanning
+The lab printer is not responding; who should I tell?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: printing and scanning
+Who supports printing services on campus?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: printing and scanning
+Where can I report a printer problem?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: printing and scanning
+How do I update my contact details on the student portal?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: student portal profile
+My portal profile has incorrect information; who can correct it?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: student portal profile
+Where can I change my account settings?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: student portal profile
+How do I update my profile picture on the university system?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: student portal profile
+Who handles technical issues with student profile information?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: student portal profile
+I am not receiving the verification code for my account; what should I do?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: multi-factor access
+How can I resolve a problem with account verification?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: multi-factor access
+Who helps when the login security code does not arrive?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: multi-factor access
+My account verification step keeps failing; where do I get support?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: multi-factor access
+How do I update the phone used for account verification?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: multi-factor access
+The student portal does not work properly on my phone; who can help?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: mobile access
+Is there a mobile app for accessing university services?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: mobile access
+How do I fix the portal display on my smartphone?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: mobile access
+Who supports students using university systems on mobile devices?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: mobile access
+I cannot upload a document from my phone; where do I report it?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: mobile access
+Is the student portal currently unavailable?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: system downtime
+Where can I check notices about system maintenance?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: system downtime
+Who should I contact if the university system is offline?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: system downtime
+The learning platform is not loading for anyone in my class; where do we report it?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: system downtime
+How are students informed about planned ICT maintenance?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: system downtime
+My document will not upload to the student portal; what can I do?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: file upload
+Who can help with an upload error on the university system?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: file upload
+The e-learning platform rejects my assignment file; where do I get technical support?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: file upload
+What file format is accepted by the online submission system?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: file upload
+Where do I report a failed document upload?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: file upload
+Where can I report a suspicious email using the university name?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: cybersecurity
+I think my student account has been accessed by someone else; who should I tell?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: cybersecurity
+Who handles suspected phishing messages sent to students?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: cybersecurity
+How do I report a possible security breach of my university account?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: cybersecurity
+Where can I get advice on keeping my student account secure?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: cybersecurity
+I lost a file stored on a university computer; can ICT help?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: data recovery
+Who can advise me about recovering a deleted coursework file?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: data recovery
+How do I report missing data from my university account?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: data recovery
+Is there support for restoring files from university systems?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: data recovery
+Where can I ask about recovering a document from a lab computer?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: data recovery
+My university-issued device is not starting; where can I get help?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: hardware support
+Who handles technical faults with university computers?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: hardware support
+Where do I report a broken keyboard in the computer lab?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: hardware support
+Can ICT help diagnose a laptop connection problem?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: hardware support
+How do I request technical support for a computer fault?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: hardware support
+I do not know where to find a feature in the student portal; who can guide me?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: system navigation
+Is there a user guide for the university online systems?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: system navigation
+Where can I learn how to use the e-learning platform?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: system navigation
+Who provides technical orientation for new students?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: system navigation
+Can someone show me how to use the online student services?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: system navigation
+Which office handles student ICT support requests?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: general ICT
+Where can I get help with a university system problem?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: general ICT
+Who should I contact about a technical issue?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: general ICT
+I have an account problem; which team can assist?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: general ICT
+How do I reach the ICT help desk?,ICT Support,synthetic,YES,pending_review,Synthetic example; intent: general ICT
+How do I register my units for this semester?,Registration,synthetic,YES,pending_review,Synthetic example; intent: unit registration
+Where can I select the units I will study?,Registration,synthetic,YES,pending_review,Synthetic example; intent: unit registration
+Who can guide me through online unit registration?,Registration,synthetic,YES,pending_review,Synthetic example; intent: unit registration
+What steps should I follow to register course units?,Registration,synthetic,YES,pending_review,Synthetic example; intent: unit registration
+How do I confirm that my units have been registered?,Registration,synthetic,YES,pending_review,Synthetic example; intent: unit registration
+When does unit registration close?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration deadline
+Where can I confirm the registration deadline for this semester?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration deadline
+What is the last day to register my units?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration deadline
+Who announces changes to the registration closing date?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration deadline
+Can I still register units after the deadline?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration deadline
+How do I add a unit after submitting my registration?,Registration,synthetic,YES,pending_review,Synthetic example; intent: add unit
+Can I include another course unit in my semester selection?,Registration,synthetic,YES,pending_review,Synthetic example; intent: add unit
+Who approves requests to add a unit?,Registration,synthetic,YES,pending_review,Synthetic example; intent: add unit
+Where do I submit a unit addition request?,Registration,synthetic,YES,pending_review,Synthetic example; intent: add unit
+What is the procedure for adding a missed unit?,Registration,synthetic,YES,pending_review,Synthetic example; intent: add unit
+How can I drop a unit from my semester registration?,Registration,synthetic,YES,pending_review,Synthetic example; intent: drop unit
+Who handles requests to withdraw from a course unit?,Registration,synthetic,YES,pending_review,Synthetic example; intent: drop unit
+What is the deadline for dropping a registered unit?,Registration,synthetic,YES,pending_review,Synthetic example; intent: drop unit
+Where do I request removal of a unit from my portal?,Registration,synthetic,YES,pending_review,Synthetic example; intent: drop unit
+Can I change my registered units after the semester begins?,Registration,synthetic,YES,pending_review,Synthetic example; intent: drop unit
+I registered the wrong unit; how can I correct it?,Registration,synthetic,YES,pending_review,Synthetic example; intent: wrong unit
+Who can fix an incorrect unit on my registration list?,Registration,synthetic,YES,pending_review,Synthetic example; intent: wrong unit
+How do I report a unit that was selected by mistake?,Registration,synthetic,YES,pending_review,Synthetic example; intent: wrong unit
+Where can I request correction of my semester units?,Registration,synthetic,YES,pending_review,Synthetic example; intent: wrong unit
+My portal shows a unit I am not taking; who can help?,Registration,synthetic,YES,pending_review,Synthetic example; intent: wrong unit
+One of my required units is missing from the portal; what should I do?,Registration,synthetic,YES,pending_review,Synthetic example; intent: missing unit
+Who can add a unit that is not appearing for registration?,Registration,synthetic,YES,pending_review,Synthetic example; intent: missing unit
+Why is a core unit unavailable in my registration list?,Registration,synthetic,YES,pending_review,Synthetic example; intent: missing unit
+Where do I report a missing course unit?,Registration,synthetic,YES,pending_review,Synthetic example; intent: missing unit
+How can I register a unit that is not displayed?,Registration,synthetic,YES,pending_review,Synthetic example; intent: missing unit
+How do I register for my programme at the start of the year?,Registration,synthetic,YES,pending_review,Synthetic example; intent: course registration
+Where can I confirm my programme registration status?,Registration,synthetic,YES,pending_review,Synthetic example; intent: course registration
+Who handles student course registration records?,Registration,synthetic,YES,pending_review,Synthetic example; intent: course registration
+What should I do if my programme is not listed on the portal?,Registration,synthetic,YES,pending_review,Synthetic example; intent: course registration
+How do I complete registration for my course?,Registration,synthetic,YES,pending_review,Synthetic example; intent: course registration
+How do I activate my registration for the new semester?,Registration,synthetic,YES,pending_review,Synthetic example; intent: semester activation
+Who confirms that I am registered for the current semester?,Registration,synthetic,YES,pending_review,Synthetic example; intent: semester activation
+Where can I check my semester enrolment status?,Registration,synthetic,YES,pending_review,Synthetic example; intent: semester activation
+My semester registration is still pending; who can help?,Registration,synthetic,YES,pending_review,Synthetic example; intent: semester activation
+What does it mean if my semester status is inactive?,Registration,synthetic,YES,pending_review,Synthetic example; intent: semester activation
+Can I request late registration for this semester?,Registration,synthetic,YES,pending_review,Synthetic example; intent: late registration
+What is the process for registering after the normal deadline?,Registration,synthetic,YES,pending_review,Synthetic example; intent: late registration
+Who approves late unit registration?,Registration,synthetic,YES,pending_review,Synthetic example; intent: late registration
+Where can I ask about a late registration penalty?,Registration,synthetic,YES,pending_review,Synthetic example; intent: late registration
+How do I submit a late registration request?,Registration,synthetic,YES,pending_review,Synthetic example; intent: late registration
+How do I download proof of my unit registration?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration confirmation
+Where can I get a registration confirmation slip?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration confirmation
+Who can verify my registered units?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration confirmation
+How do I print my semester registration form?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration confirmation
+Can I obtain an official copy of my registration record?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration confirmation
+How do I request a change of academic programme?,Registration,synthetic,YES,pending_review,Synthetic example; intent: programme change
+Who handles applications to transfer to another course within the university?,Registration,synthetic,YES,pending_review,Synthetic example; intent: programme change
+Can I change my degree programme after joining?,Registration,synthetic,YES,pending_review,Synthetic example; intent: programme change
+Where do I submit a programme transfer request?,Registration,synthetic,YES,pending_review,Synthetic example; intent: programme change
+What requirements apply when changing my programme?,Registration,synthetic,YES,pending_review,Synthetic example; intent: programme change
+How do I defer my studies for a semester?,Registration,synthetic,YES,pending_review,Synthetic example; intent: deferment
+Who receives requests for academic deferment?,Registration,synthetic,YES,pending_review,Synthetic example; intent: deferment
+What documents are needed to apply for deferment?,Registration,synthetic,YES,pending_review,Synthetic example; intent: deferment
+Where can I find the study deferment procedure?,Registration,synthetic,YES,pending_review,Synthetic example; intent: deferment
+How do I resume registration after a period of deferment?,Registration,synthetic,YES,pending_review,Synthetic example; intent: deferment
+How do I register when returning from an approved break in study?,Registration,synthetic,YES,pending_review,Synthetic example; intent: semester resumption
+Who confirms my resumption after deferment?,Registration,synthetic,YES,pending_review,Synthetic example; intent: semester resumption
+Where do I report to reactivate my student status?,Registration,synthetic,YES,pending_review,Synthetic example; intent: semester resumption
+What steps are required before registering for a new semester after a break?,Registration,synthetic,YES,pending_review,Synthetic example; intent: semester resumption
+How do I notify the university that I am resuming studies?,Registration,synthetic,YES,pending_review,Synthetic example; intent: semester resumption
+How do I check whether I have met a unit prerequisite?,Registration,synthetic,YES,pending_review,Synthetic example; intent: unit prerequisites
+Why am I blocked from registering for an advanced unit?,Registration,synthetic,YES,pending_review,Synthetic example; intent: unit prerequisites
+Who explains prerequisite requirements for course units?,Registration,synthetic,YES,pending_review,Synthetic example; intent: unit prerequisites
+Where can I confirm the units needed before taking another unit?,Registration,synthetic,YES,pending_review,Synthetic example; intent: unit prerequisites
+Can the department verify my eligibility to register for a unit?,Registration,synthetic,YES,pending_review,Synthetic example; intent: unit prerequisites
+How do I register again for a unit I need to retake?,Registration,synthetic,YES,pending_review,Synthetic example; intent: retake registration
+Where do I add a failed unit to my current registration?,Registration,synthetic,YES,pending_review,Synthetic example; intent: retake registration
+Who guides students registering for repeat units?,Registration,synthetic,YES,pending_review,Synthetic example; intent: retake registration
+How can I confirm that a retake unit is on my record?,Registration,synthetic,YES,pending_review,Synthetic example; intent: retake registration
+What is the procedure for registering a carry-over unit?,Registration,synthetic,YES,pending_review,Synthetic example; intent: retake registration
+How do finalists confirm their remaining unit registration?,Registration,synthetic,YES,pending_review,Synthetic example; intent: finalist registration
+Who checks unit registration for students completing their programme?,Registration,synthetic,YES,pending_review,Synthetic example; intent: finalist registration
+Where can I verify that I have registered all outstanding units?,Registration,synthetic,YES,pending_review,Synthetic example; intent: finalist registration
+How do I correct my final-year unit selection?,Registration,synthetic,YES,pending_review,Synthetic example; intent: finalist registration
+Who handles registration questions from students due to complete their studies?,Registration,synthetic,YES,pending_review,Synthetic example; intent: finalist registration
+My registration is blocked on the portal; which office can explain why?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration hold
+How do I resolve a restriction preventing unit registration?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration hold
+Who handles registration holds on student accounts?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration hold
+The system will not let me submit my units; where do I report it?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration hold
+Where can I ask about a pending registration approval?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration hold
+How do I confirm that my name appears on the class list?,Registration,synthetic,YES,pending_review,Synthetic example; intent: class list
+Who updates the official list of students registered for a unit?,Registration,synthetic,YES,pending_review,Synthetic example; intent: class list
+My name is missing from the unit class list; where do I report it?,Registration,synthetic,YES,pending_review,Synthetic example; intent: class list
+How can I check the students enrolled in my course unit?,Registration,synthetic,YES,pending_review,Synthetic example; intent: class list
+Who corrects errors in semester class lists?,Registration,synthetic,YES,pending_review,Synthetic example; intent: class list
+When does registration for the next semester begin?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration dates
+Where can I find the semester registration schedule?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration dates
+Who publishes the dates for course unit registration?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration dates
+Has the registration period for continuing students been announced?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration dates
+How do I know when my year of study should register?,Registration,synthetic,YES,pending_review,Synthetic example; intent: registration dates
+Which office handles student registration inquiries?,Registration,synthetic,YES,pending_review,Synthetic example; intent: general registration
+Where can I get help with a unit registration issue?,Registration,synthetic,YES,pending_review,Synthetic example; intent: general registration
+Who should I contact about my semester enrolment?,Registration,synthetic,YES,pending_review,Synthetic example; intent: general registration
+I have a registration question; which department can assist?,Registration,synthetic,YES,pending_review,Synthetic example; intent: general registration
+How do I reach the academic registry about registration?,Registration,synthetic,YES,pending_review,Synthetic example; intent: general registration

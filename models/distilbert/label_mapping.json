@@ -1,0 +1,20 @@
+{
+    "label2id": {
+        "Academic Support": 0,
+        "Accommodation": 1,
+        "Admissions": 2,
+        "Examinations": 3,
+        "Fees": 4,
+        "ICT Support": 5,
+        "Registration": 6
+    },
+    "id2label": {
+        "0": "Academic Support",
+        "1": "Accommodation",
+        "2": "Admissions",
+        "3": "Examinations",
+        "4": "Fees",
+        "5": "ICT Support",
+        "6": "Registration"
+    }
+}

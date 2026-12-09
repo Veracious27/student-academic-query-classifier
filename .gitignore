@@ -1,0 +1,40 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Large model files and training checkpoints
+models/distilbert/model.safetensors
+models/distilbert/checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Exclude dataset backups and review files
+data/student_queries_clean_backup.csv
+data/batch1_similarity_review.csv
+data/batch1_similarity_reviewed.csv
+data/student_query_collection_template.csv

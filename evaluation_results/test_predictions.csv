@@ -1,0 +1,820 @@
+query,category,actual_category,predicted_category,confidence,correct_prediction
+"Hello, I was locked out of the online exam, what should I do? I have tried several times.",Examinations,Examinations,Examinations,0.9976418,True
+What is the caution money refund procedure? Kindly advise.,Fees,Fees,Fees,0.99815,True
+Quick question: I cannot download my exam card from the portal.,Examinations,Examinations,Examinations,0.99766076,True
+"Good afternoon, how do I apply for a special examination?",Examinations,Examinations,Examinations,0.99772793,True
+Please is there an application fee and how much is it,Admissions,Admissions,Admissions,0.99773467,True
+"Excuse me, how do I get a registration confirmation slip?",Registration,Registration,Registration,0.99795246,True
+"Hello, what is the penalty for missing a CAT? I need this today.",Examinations,Examinations,Examinations,0.99740666,True
+"Hello, do you accept international students? It is urgent.",Admissions,Admissions,Admissions,0.9975625,True
+"Hi there, how do I log into the e-learning platform? Any help will be appreciated.",ICT Support,ICT Support,ICT Support,0.9977131,True
+"Hello, my fee statement shows a negative balance, what does it mean? It is urgent.",Fees,Fees,Fees,0.99824834,True
+What are the pre-requisites for STA 204?,Registration,Registration,Registration,0.9948742,True
+can i sit an exam if my fees are not cleared? please help,Examinations,Examinations,Examinations,0.9976949,True
+Is there Wi-Fi in the hostels? Kindly advise.,Accommodation,Accommodation,Accommodation,0.9973871,True
+"Good evening, how do I apply for off-campus accommodation approval? Any help will be appreciated.",Accommodation,Accommodation,Accommodation,0.99745005,True
+"Good morning, I am a continuing final year student, how do I register? Please help.",Registration,Registration,Registration,0.99785185,True
+"Hello, can I change my course after receiving admission? Please help.",Admissions,Admissions,Admissions,0.9978612,True
+"Hello, when will the second year timetable be published? Thank you.",Examinations,Examinations,Examinations,0.9974051,True
+"Hello, the student portal shows a blank page. Please help.",ICT Support,ICT Support,ICT Support,0.99762255,True
+"Hi, how do I change from Medicine to a different programme? Asante.",Registration,Registration,Registration,0.9971648,True
+"My fee statement shows a negative balance, what does it mean? Kindly advise.",Fees,Fees,Fees,0.9982297,True
+"Excuse me, who approves my unit registration? Any help will be appreciated.",Registration,Registration,Registration,0.99791676,True
+"Hi there, how do I register for a unit from another department? Kindly advise.",Registration,Registration,Registration,0.9978776,True
+"Hi, my name is a student at Embu. How do I find internship opportunities? Asante.",Academic Support,Academic Support,Academic Support,0.9978255,True
+"Hi, my name is a student at Embu. How do I contact my academic advisor? Any help will be appreciated.",Academic Support,Academic Support,Academic Support,0.9980556,True
+"Hello, I am a second-year student. Does the university accept HELB for fee payment",Fees,Fees,Fees,0.9981993,True
+"Hi, I am a undergraduate student in Mathematics. Do I need to clear fees before registering? Any help will be appreciated.",Registration,Registration,Registration,0.9968125,True
+"Hello, can I get a hostel as a self-sponsored student?",Accommodation,Accommodation,Accommodation,0.99750984,True
+Kindly help: How do I contact my lecturer for BBM 205?,Academic Support,Academic Support,Academic Support,0.9978896,True
+"Hello, I think my account was hacked, what should I do? Please help.",ICT Support,ICT Support,ICT Support,0.99764025,True
+Are there extra charges for activity?,Fees,Fees,Fees,0.9979978,True
+how long does the economics programme take? i have tried several times,Admissions,Admissions,Admissions,0.9975593,True
+Kindly help: Where can I find past papers for EDU 120? Thanks in advance.,Academic Support,Academic Support,Academic Support,0.9978866,True
+Are evening or weekend classes available for Biochemistry? Asante.,Admissions,Admissions,Admissions,0.9974692,True
+do you offer architecture as a certificate programme? i have been waiting for days,Admissions,Admissions,Admissions,0.9976574,True
+Please how do I apply for a fee waiver?,Fees,Fees,Fees,0.9981468,True
+How do I apply for a special examination?,Examinations,Examinations,Examinations,0.99770975,True
+Kindly help: When will the fourth year timetable be published? It is urgent.,Examinations,Examinations,Examinations,0.99742293,True
+Does the university offer counselling services? Asante.,Academic Support,Academic Support,Academic Support,0.9977214,True
+"Excuse me, which clubs can I join on campus? It is urgent.",Academic Support,Academic Support,Academic Support,0.9977254,True
+My marks for EDU 120 are missing from the portal.,Examinations,Examinations,Examinations,0.997519,True
+"Hello, I am a final year student. Where can I get help with data analysis for my project? I have been waiting for days.",Academic Support,Academic Support,Academic Support,0.998042,True
+"Hi, I am a certificate student in Architecture. How do I pay for a hostel room?",Accommodation,Accommodation,Accommodation,0.9973622,True
+Please can mature-age candidates apply for Pharmacy? It is urgent.,Admissions,Admissions,Admissions,0.9976514,True
+"Excuse me, how do I join the class group for ECO 103?",Registration,Registration,Registration,0.99765104,True
+"Hello, I am a second-year stduent. What documents are needed for reporting day? Kindly advise.",Admissions,Admissions,Admissions,0.9975821,True
+"Hey, how do I apply for masters studies with a diploma?",Admissions,Admissions,Admissions,0.99795145,True
+"I missed my exam due to illness, what should I do? I have been waiting for days.",Examinations,Examinations,Examinations,0.99768937,True
+Please how do I vacate the hostel at the end of semester two,Accommodation,Accommodation,Accommodation,0.9975057,True
+Kindly help: How do I improve my grades in EDU 120?,Academic Support,Academic Support,Academic Support,0.9976937,True
+"Hi, I am a postgraduate diploma student in Procurement and Logistics. Can mature-age candidates apply for Business Administration?",Admissions,Admissions,Admissions,0.997721,True
+Please where is the ICT help desk located?,ICT Support,ICT Support,ICT Support,0.9972258,True
+"Hello, what is the penalty for missing a CAT?",Examinations,Examinations,Examinations,0.9974005,True
+I would like to know. My university email is not working. I need this today.,ICT Support,ICT Support,ICT Support,0.99771297,True
+"Good morning, do the hostels have a laundry area?",Accommodation,Accommodation,Accommodation,0.9974814,True
+I would like to know. Do I need an interview to join Mathematics?,Admissions,Admissions,Admissions,0.9977858,True
+"Hi there, the portal says my registration is pending approval. I have been waiting for days.",Registration,Registration,Registration,0.9976525,True
+"Hello, when will my thesis examiners' rpeort be ready?",Examinations,Examinations,Examinations,0.9973385,True
+Kindly help: Can I defer my admission to the next intake?,Admissions,Admissions,Admissions,0.9978538,True
+"Hi, my name is a student at Embu. How do I get a result slip? Any help will be appreciated.",Examinations,Examinations,Examinations,0.99756634,True
+"Hello, I am overwhelmed with stress from school, who can I talk to?",Academic Support,Academic Support,Academic Support,0.99782145,True
+Kindly help: What happens if I lose my student ID before an exam?,Examinations,Examinations,Examinations,0.997664,True
+"Good afternoon, I cannot access the eduroam.",ICT Support,ICT Support,ICT Support,0.9976406,True
+"Good morning, I think my account was hacked, what should I do? Thanks.",ICT Support,ICT Support,ICT Support,0.9976318,True
+Can I audit a unit without taking the exam? Any help will be appreciated.,Registration,Registration,Registration,0.99765223,True
+"Hey, I failed ACC 110, what are my options? Thanks.",Academic Support,Academic Support,Academic Support,0.9977374,True
+"i registered the wrong unit, how can i fix it? asante",Registration,Registration,Registration,0.9978677,True
+"Hello, I keep getting logged out of the university email.",ICT Support,ICT Support,ICT Support,0.99770075,True
+"Hey, how do I get tutoring for EDU 120?",Academic Support,Academic Support,Academic Support,0.9978752,True
+"dear admin, does the university offer counselling services? kindly advise",Academic Support,Academic Support,Academic Support,0.99769515,True
+Quick question: How do I apply for admission to the university? I need this today,Admissions,Admissions,Admissions,0.99784255,True
+What are the requirements for postgraduate diploma admission?,Admissions,Admissions,Admissions,0.99776757,True
+Where can I print my exam card? I need this today.,Examinations,Examinations,Examinations,0.9977285,True
+"dear admin, when does registration for third semester open? thanks in advance",Registration,Registration,Registration,0.9976877,True
+"Hi there, I paid twice by mistake, can I get a refund? Kindly advise",Fees,Fees,Fees,0.9981981,True
+"Good afternoon, can a postgraduate student get a room? Asante.",Accommodation,Accommodation,Accommodation,0.9973611,True
+Is there an orientation for first-year students? I have tried several times.,Admissions,Admissions,Admissions,0.9975781,True
+"dear admin, how do i apply for readmission? it is urgent",Registration,Registration,Registration,0.99735594,True
+"Excuse me, how much is the rent for Kamama hostels? Thanks.",Accommodation,Accommodation,Accommodation,0.99753016,True
+I would like to know. Can I get credit transfer for units done at another institution?,Admissions,Admissions,Admissions,0.99773455,True
+"Hello, I am a new student. How do I get my hostel deposit back?",Accommodation,Accommodation,Accommodation,0.99748623,True
+When will the admission letters be released?,Admissions,Admissions,Admissions,0.9975637,True
+Kindly help: When does registration for first semester open? Thanks.,Registration,Registration,Registration,0.9977584,True
+"Hello, I am a first year student. What is the cost of retaking CSC 401? Thank you.",Fees,Fees,Fees,0.9981592,True
+Please how do I contact ICT support? Thanks in advance,ICT Support,ICT Support,ICT Support,0.99746263,True
+"Hello, I am a first-year student. Is there a writing centre for students? Please help.",Academic Support,Academic Support,Academic Support,0.9976526,True
+What happens if I do not clear my fees? Please help.,Fees,Fees,Fees,0.998214,True
+"hi, i am a phd student in pharmacy. how do i check my admission status? kindly advise",Admissions,Admissions,Admissions,0.99791926,True
+Please do the hostels have a laundry area? It is urgent.,Accommodation,Accommodation,Accommodation,0.9974734,True
+I would like to know. How do I get tutoring for MAT 101? I have tried several times.,Academic Support,Academic Support,Academic Support,0.9978498,True
+How do I improve my grades in EDU 120,Academic Support,Academic Support,Academic Support,0.9975319,True
+"Hello, I am a third year student. Can I transfer my fees to the next semester",Fees,Fees,Fees,0.99821556,True
+"I got a B- in KCSE, can I be admitted to Computer Science?",Admissions,Admissions,Admissions,0.9977412,True
+"Hello, I am a fourth year student. I paid through bursary but my balance has not changed. I need this today.",Fees,Fees,Fees,0.9981318,True
+i would like to know. what is the reporting date for new students,Admissions,Admissions,Admissions,0.9974159,True
+"Hi, I am a diploma student in Business Administration. How can I confirm that my admission is genuine? Asante.",Admissions,Admissions,Admissions,0.9978701,True
+Please why is my fee balance different from the fee structure? Kindly advise.,Fees,Fees,Fees,0.9981477,True
+"Hi, I am a postgraduate diploma student in Agribusiness. How do I apply for admission to the university? I have been waiting for days.",Admissions,Admissions,Admissions,0.9977944,True
+"good afternoon, how do i register for my project or thesis? i have tried several times",Registration,Registration,Registration,0.99786395,True
+"Hi, how do I get a receipt for the fees I paid? It is urgent.",Fees,Fees,Fees,0.99815863,True
+Kindly help: Can a postgraduate student get a room? Thanks.,Accommodation,Accommodation,Accommodation,0.9973264,True
+"Good afternoon, how do I print documents at the computer lab? I have tried several times.",ICT Support,ICT Support,ICT Support,0.99759763,True
+My hostel application has not been approved.,Accommodation,Accommodation,Accommodation,0.9974758,True
+"Hi, my name is a student at Embu. What is the caution money refund procedure? Asante.",Fees,Fees,Fees,0.998137,True
+Please what items am I allowed to bring into the hostel? Thanks.,Accommodation,Accommodation,Accommodation,0.9975668,True
+"Hi, how do I get a fee clearance form?",Fees,Fees,Fees,0.99827397,True
+"Hi, my name is a student at Embu. How do I defer third semester?",Registration,Registration,Registration,0.9975425,True
+"Hello, I am a first-year student. How do I reset my password for the Wi-Fi? Thanks in advance.",ICT Support,ICT Support,ICT Support,0.9976538,True
+"Hello, which campuses offer Architecture? Thanks in advance.",Admissions,Admissions,Admissions,0.99714077,True
+Wihch clubs can I join on campus? I need this today.,Academic Support,Academic Support,Academic Support,0.9971933,True
+Kindly help: How do I pay medical fees using Equity Bank? I need this today,Fees,Fees,Fees,0.9981154,True
+"Good evening, how do I submit my research proposal for approval? Thanks.",Academic Support,Academic Support,Academic Support,0.9979881,True
+"Hello, I am a new student. What is the reporting date for new students?",Admissions,Admissions,Admissions,0.99736553,True
+Where is the accommodation office located? Thanks.,Accommodation,Accommodation,Accommodation,0.9973832,True
+"Hello, I am a second year student. Is there a free Microsoft Office licence for students? Kindly advise.",ICT Support,ICT Support,ICT Support,0.9974885,True
+"Good afternoon, how do I get the admission number for a new student? Kindly advise.",Admissions,Admissions,Admissions,0.9978542,True
+"Excuse me, what time does the CSC 401 exam start? Kindly advise.",Examinations,Examinations,Examinations,0.99776447,True
+"hi, i am a postgraduate diploma student in hospitality management. what happens if i do not clear my fees",Fees,Fees,Fees,0.99806076,True
+"Hello, does the university offer counselling services? Kindly advise.",Academic Support,Academic Support,Academic Support,0.9977616,True
+Quick question: How do I resume studies after deferment? I have tried several times.,Registration,Registration,Registration,0.99764556,True
+"Hlelo, my application is stuck at 'pending', what does it mean?",Admissions,Admissions,Admissions,0.9978877,True
+How do I request a provisional transcript? I need this today.,Examinations,Examinations,Examinations,0.9974897,True
+"hello, i am a new student. when will accommodation allocation be announced? asante",Accommodation,Accommodation,Accommodation,0.99726033,True
+"hello, i am a second-year student. how can i check my outstanding fee balance",Fees,Fees,Fees,0.99813473,True
+"Hi, I am a PhD student in Biochemistry. Can I pay my fees in instalments?",Fees,Fees,Fees,0.9980513,True
+How do I pay special exam fees using sponsor?,Fees,Fees,Fees,0.99775285,True
+"Good afternoon, I cannot access the ERP system.",ICT Support,ICT Support,ICT Support,0.9974252,True
+Please what is the penalty for damaging hostel property?,Accommodation,Accommodation,Accommodation,0.9974287,True
+"Hi there, I am struggling with my coursework. Who can help me? Asante.",Academic Support,Academic Support,Academic Support,0.9979886,True
+"I thnik my NUR 310 result is wrong, how do I appeal? Thanks.",Examinations,Examinations,Examinations,0.9975688,True
+"Hello, I am a third year student. My lecturer has not responded to my email, what should I do? I have tried several times.",Academic Support,Academic Support,Academic Support,0.9977666,True
+"Please my results show 'incomplete', what does that mean?",Examinations,Examinations,Examinations,0.99765515,True
+"hello, how do i apply for industrial attachment? it is urgent",Registration,Registration,Registration,0.99759775,True
+"Hello, I am a new student. How do I apply for a room in main campus hostels? Any help will be appreciated.",Accommodation,Accommodation,Accommodation,0.9975001,True
+Are there mentorship programmes for second-year students? Asante.,Academic Support,Academic Support,Academic Support,0.9977755,True
+Are there mentorship programmes for second year students?,Academic Support,Academic Support,Academic Support,0.9978174,True
+How do I get the admission number for a new student? Thanks in advance.,Admissions,Admissions,Admissions,0.9977901,True
+Where can I use computers on campus? Please help.,ICT Support,ICT Support,ICT Support,0.99752253,True
+"Hello, I am a new student. The ERP system is down, when will it be back?",ICT Support,ICT Support,ICT Support,0.9973712,True
+"Good evening, I lost my student ID, how do I replace it? I need this today.",Registration,Registration,Registration,0.99776256,True
+"Excuse me, how many units can I register for in one semester? Any help will be appreciated.",Registration,Registration,Registration,0.9978654,True
+"Excuse me, I cannot access the Moodle. Thanks in advance.",ICT Support,ICT Support,ICT Support,0.99764615,True
+"Good afternoon, how do I download my fee statement? I need this today.",Fees,Fees,Fees,0.9982145,True
+"Hello, is there Wi-Fi in the hostels?",Accommodation,Accommodation,Accommodation,0.99733764,True
+"Dear admin, when are the graduation lists released? I have been waiting for days.",Examinations,Examinations,Examinations,0.9975545,True
+"Hi, my name is a student at Embu. What is the application procedure for PhD programmes? Asante.",Admissions,Admissions,Admissions,0.99783415,True
+I would like to know. How do I apply to postpone my exams? Thanks in advance.,Examinations,Examinations,Examinations,0.9977149,True
+"Hi, can I host visitors in the hostel? Thanks in advance.",Accommodation,Accommodation,Accommodation,0.9975101,True
+"Good morning, I have forgotten my student portal password. Thank you.",ICT Support,ICT Support,ICT Support,0.9977276,True
+"hi, my name is a student at embu. how do i apply to postpone my exams? please help",Examinations,Examinations,Examinations,0.99767333,True
+Kindly help: How do I apply for exemption from CSC 401?,Registration,Registration,Registration,0.9976525,True
+"Hello, I am a fourth year student. How do I activate my student email account? Thanks in advance.",ICT Support,ICT Support,ICT Support,0.99779594,True
+"Good evening, how do I vacate the hostel at the end of semester one? I have been waiting for days.",Accommodation,Accommodation,Accommodation,0.99754924,True
+"hi, can a postgraduate student get a room? kindly advise",Accommodation,Accommodation,Accommodation,0.99733776,True
+"Hi, my name is a student at Embu. When will my thesis examiners' report be ready?",Examinations,Examinations,Examinations,0.9976031,True
+I would like to know. Where can I get help with data analysis for my project?,Academic Support,Academic Support,Academic Support,0.99798644,True
+Pelase what time does the library open? I have been waiting for days.,Academic Support,Academic Support,Academic Support,0.99737525,True
+Which banks can I use to deposit fees? Thanks in advance.,Fees,Fees,Fees,0.9977683,True
+What is the minimum KCSE grade for Nursing?,Admissions,Admissions,Admissions,0.9973379,True
+I would like to know. I keep getting logged out of the exam card portal. I have been waiting for days.,ICT Support,ICT Support,ICT Support,0.9976931,True
+How many students share a room in double rooms?,Accommodation,Accommodation,Accommodation,0.99730885,True
+Can I sit an exam if my fees are not cleared? I have been waiting for days.,Examinations,Examinations,Examinations,0.997663,True
+"Excuse me, I am struggling with my coursework. Who can help me? Any help will be appreciated.",Academic Support,Academic Support,Academic Support,0.99796945,True
+"Hi, I am a undergraduate student in Information Technology. How can I connect to the university Wi-Fi?",ICT Support,ICT Support,ICT Support,0.99759823,True
+Can I defer my admission to the next intake?,Admissions,Admissions,Admissions,0.99783957,True
+"Hello, I am a new student. What are the pre-requisites for NUR 310? Asante.",Registration,Registration,Registration,0.99629766,True
+"Good afternoon, can I get credit transfer for units done at another institution? It is urgent.",Admissions,Admissions,Admissions,0.9977921,True
+"Hi, my name is a student at Embu. Are there extra charges for library?",Fees,Fees,Fees,0.9980027,True
+My student number is not recognized by the student portal.,ICT Support,ICT Support,ICT Support,0.9975604,True
+How do I vacate the hostel at the end of second semester?,Accommodation,Accommodation,Accommodation,0.99753654,True
+"Good afternoon, the Wi-Fi in the library is very slow. I have been waiting for days.",ICT Support,ICT Support,ICT Support,0.9975484,True
+"Hi, where can I find past papers for EDU 120? Thank you.",Academic Support,Academic Support,Academic Support,0.9979474,True
+"Hello, I am a fourth year student. Are there hostel rooms available for students? It is urgent.",Accommodation,Accommodation,Accommodation,0.9974605,True
+"Good morning, how do I apply for a special examination?",Examinations,Examinations,Examinations,0.99772066,True
+"hi, my name is a student at embu. i failed sta 204, what are my options? i have been waiting for days",Academic Support,Academic Support,Academic Support,0.99748945,True
+How do I print documents at the computer lab? It is urgent.,ICT Support,ICT Support,ICT Support,0.9976706,True
+when does the may intake open? please help,Admissions,Admissions,Admissions,0.9976292,True
+"Good afternoon, do you accept international students? I have been waiting for days.",Admissions,Admissions,Admissions,0.99756134,True
+"Good evening, what is the minimum KCSE grade for Law?",Admissions,Admissions,Admissions,0.9973297,True
+What documents do I need to upload with my application? Thanks.,Admissions,Admissions,Admissions,0.9978829,True
+What is the reporting date for new students? Please help.,Admissions,Admissions,Admissions,0.9975915,True
+"Good morning, is there an application fee and how much is it? I have been waiting for days.",Admissions,Admissions,Admissions,0.9977864,True
+"hi, my name is a student at embu. what is the university paybill number",Fees,Fees,Fees,0.99798644,True
+"hi, can i sit an exam if my fees are not cleared",Examinations,Examinations,Examinations,0.9976229,True
+"hello, i am a new student. i am a continuing second-year student, how do i register",Registration,Registration,Registration,0.9978764,True
+how do i find internship opportunities? please help,Academic Support,Academic Support,Academic Support,0.9978942,True
+"Good morning, can I change my hostel room? Kindly advise.",Accommodation,Accommodation,Accommodation,0.9975036,True
+"Good evening, where can I get academic guidance? Thanks in advance.",Academic Support,Academic Support,Academic Support,0.99797016,True
+"Hello, I am a fourth year student. I need help choosing my course units. Please help.",Academic Support,Academic Support,Academic Support,0.99789965,True
+"Hello, I am a new student. Are there research grants for masters students?",Academic Support,Academic Support,Academic Support,0.99789053,True
+What are the cluster subjects for Nursing?,Admissions,Admissions,Admissions,0.99739563,True
+Is it safe to live in private hostels around the campus? Kindly advise.,Accommodation,Accommodation,Accommodation,0.9974022,True
+"Hey, where can I download the admission letter",Admissions,Admissions,Admissions,0.99785334,True
+"Please my account has been locked, how can I unlock it? Thanks in advance.",ICT Support,ICT Support,ICT Support,0.9975827,True
+Quick question: Can I extend my stay in the hostel after exams? Thanks.,Accommodation,Accommodation,Accommodation,0.99750644,True
+"Hello, what documents are needed for reporting day? Thanks.",Admissions,Admissions,Admissions,0.9971637,True
+"Hello, can I change my course after receiving admission?",Admissions,Admissions,Admissions,0.9978708,True
+"Dear admin, I cannot see my course on the library portal. Thanks.",ICT Support,ICT Support,ICT Support,0.99734086,True
+"Hi, my name is a student at Embu. How do I pay for a hostel room? I need this today.",Accommodation,Accommodation,Accommodation,0.99737835,True
+"I paid twice by mistake, can I get a refund?",Fees,Fees,Fees,0.9981592,True
+"Hello, I am a first-year student. When does the 2026/2027 intake open? Thanks in advance.",Admissions,Admissions,Admissions,0.9975655,True
+"Good evening, how do I set up two-factor authentication on my account? Thanks.",ICT Support,ICT Support,ICT Support,0.9976814,True
+"I was told CSC 401 is full, what should I do? Thanks in advance.",Registration,Registration,Registration,0.99744177,True
+"Hello, how can I get my examination results? Thank you.",Examinations,Examinations,Examinations,0.9977155,True
+"I failed STA 204, what are my options?",Academic Support,Academic Support,Academic Support,0.9975285,True
+"Hi, how do I get a recommendation letter from a lecturer?",Academic Support,Academic Support,Academic Support,0.997926,True
+"Hi, my name is a student at Embu. Are there hostel rooms available for students? I need this today.",Accommodation,Accommodation,Accommodation,0.99745566,True
+"Good evening, how are the final grades calculated? I need this today.",Examinations,Examinations,Examinations,0.99752086,True
+"Hi, my name is a student at Embu. Which unit exams have been rescheduled?",Examinations,Examinations,Examinations,0.99769324,True
+"Good morning, the Wi-Fi in the hostels is not working",ICT Support,ICT Support,ICT Support,0.9880052,True
+Can I get credit transfer for units done at another institution? I need this today.,Admissions,Admissions,Admissions,0.99774724,True
+My university email is not working.,ICT Support,ICT Support,ICT Support,0.9976146,True
+How do I resume studies after deferment? Thanks in advance.,Registration,Registration,Registration,0.99749595,True
+"Dear admin, do I need an interview to join Medicine? I have been waiting for days.",Admissions,Admissions,Admissions,0.9978204,True
+"Dear admin, I was told BBM 205 is full, what should I do? It is urgent.",Registration,Registration,Registration,0.9974814,True
+Please how do I join the class group for CSC 401? I have been waiting for days.,Registration,Registration,Registration,0.9975424,True
+"Good evening, what is the penalty for damaging hostel property? Please help.",Accommodation,Accommodation,Accommodation,0.9974969,True
+"Good morning, which browser works best with the Google Classroom? I need this today.",ICT Support,ICT Support,ICT Support,0.99764544,True
+How do I vacate the hostel at the end of first semester?,Accommodation,Accommodation,Accommodation,0.99754167,True
+"Hi, my name is a student at Embu. My fee payment is not reflecting on the student portal.",Fees,Fees,Fees,0.99808574,True
+"Hey, how do I activate my student email account? I need this today.",ICT Support,ICT Support,ICT Support,0.99780065,True
+"Good morning, my roommate is causing problems, who can I talk to? I have been waiting for days.",Accommodation,Accommodation,Accommodation,0.997051,True
+"Hi, my name is a student at Embu. How do I get my hostel deposit back? Thanks in advance.",Accommodation,Accommodation,Accommodation,0.9975049,True
+Can I swap rooms with another student? Kindly advise.,Accommodation,Accommodation,Accommodation,0.99736744,True
+"Hello, my roommate is causing problems, who can I talk to?",Accommodation,Accommodation,Accommodation,0.9971584,True
+"Hello, I am a new student. My portal displays someone else's details. I have tried several times.",ICT Support,ICT Support,ICT Support,0.99772185,True
+"Hello, how do I apply for a bursary from the university? Thank you.",Fees,Fees,Fees,0.99800164,True
+"hello, do i need to pay before i can sit exams? i need this today",Fees,Fees,Fees,0.9981597,True
+Can I swap rooms with another student?,Accommodation,Accommodation,Accommodation,0.9973724,True
+"Hi, I am a masters student in Hospitality Management. When will the examination timetable be available?",Examinations,Examinations,Examinations,0.99731135,True
+"Excuse me, what items am I allowed to bring into the hostel?",Accommodation,Accommodation,Accommodation,0.99755174,True
+"Hi, I cannot access the Moodle. I have tried several times.",ICT Support,ICT Support,ICT Support,0.9976659,True
+"Excuse me, where can I find lecture notes for BBM 205?",Academic Support,Academic Support,Academic Support,0.9977538,True
+what is the caution money refund procedure? thanks in advance,Fees,Fees,Fees,0.9981127,True
+"Hello, how can I confirm that my admission is genuine?",Admissions,Admissions,Admissions,0.99784756,True
+"Good afternoon, is there Wi-Fi in the hostels? It is urgent.",Accommodation,Accommodation,Accommodation,0.99741876,True
+Quick question: Is there an orientation for first-year students? I have tried several times.,Admissions,Admissions,Admissions,0.9976325,True
+"Hi, what are the hostel rules and regulations? Thank you.",Accommodation,Accommodation,Accommodation,0.9974542,True
+How do I apply for remarking of my script? Kindly advise.,Examinations,Examinations,Examinations,0.99729055,True
+Kindly help: Where do I send certified copies of my certificates?,Admissions,Admissions,Admissions,0.99717855,True
+I would like to know. What is the minimum KCSE grade for Agriculture?,Admissions,Admissions,Admissions,0.9973392,True
+"Good morning, I think my ECO 103 result is wrong, how do I appeal? Thank you.",Examinations,Examinations,Examinations,0.997528,True
+"Hey, can I apply with a foreign high school certificate? Thank you.",Admissions,Admissions,Admissions,0.99785835,True
+How do I change my student portal password?,ICT Support,ICT Support,ICT Support,0.9977336,True
+"Good evening, I cannot receive emails on my university account. Thanks.",ICT Support,ICT Support,ICT Support,0.99757653,True
+"Good afternoon, when will the examination timetable be available? Asante.",Examinations,Examinations,Examinations,0.9974548,True
+"Good evening, I am struggling with my coursework. Who can help me? Please help.",Academic Support,Academic Support,Academic Support,0.99797124,True
+please when is the deadline for paying fees,Fees,Fees,Fees,0.9980913,True
+Quick question: How do I get support for a disability? Thank you.,Academic Support,Academic Support,Academic Support,0.9977763,True
+"Excuse me, when does registration for semester two open?",Registration,Registration,Registration,0.9978295,True
+Is there an orientation for first-year students? It is urgent.,Admissions,Admissions,Admissions,0.9975835,True
+"I was placed by KUCCPS, what is the next step? I have been waiting for days.",Admissions,Admissions,Admissions,0.9972734,True
+"dear admin, how do i update my phone number on the portal",ICT Support,ICT Support,ICT Support,0.9976593,True
+How do I get a fee structure for Procurement and Logistics?,Fees,Fees,Fees,0.99810565,True
+How do I get academic accommodations for a medical condition,Academic Support,Academic Support,Academic Support,0.9975224,True
+"Good morning, when will accommodation allocation be announced?",Accommodation,Accommodation,Accommodation,0.9972198,True
+"Good evening, which clubs can I join on campus? Asante.",Academic Support,Academic Support,Academic Support,0.9977641,True
+"Dear admin, I have forgotten my student portal password. It is urgent.",ICT Support,ICT Support,ICT Support,0.99774075,True
+"good evening, can i change my hostel room? thanks in advance",Accommodation,Accommodation,Accommodation,0.9974976,True
+How do I get a result slip? I need this today.,Examinations,Examinations,Examinations,0.99760455,True
+"Hi, my name is a student at Embu. I cannot see my course on the university email",ICT Support,ICT Support,ICT Support,0.9974636,True
+"Hello, I am a first-year student. When does semester registration close?",Registration,Registration,Registration,0.997835,True
+"Good morning, how do I accept my admission offer?",Admissions,Admissions,Admissions,0.99771404,True
+"hello, i am struggling with my coursework. who can help me? i need this today",Academic Support,Academic Support,Academic Support,0.99800307,True
+"Dear admin, how do I update my phone number on the portal? I need this today.",ICT Support,ICT Support,ICT Support,0.99768066,True
+Can I audit a unit wihtout taking the exam?,Registration,Registration,Registration,0.9969254,True
+I would like to know. How do I accept my admission offer? I need this today.,Admissions,Admissions,Admissions,0.9977204,True
+"hello, how do i register for the research proposal unit? thanks",Registration,Registration,Registration,0.99794,True
+what happens if i do not clear my fees? i have been waiting for days,Fees,Fees,Fees,0.99821764,True
+"Hi there, how long does the Procurement and Logistics programme take?",Admissions,Admissions,Admissions,0.9977518,True
+"Hi, I am a undergraduate student in Computer Science. I keep getting logged out of the library portal. Thanks in advance.",ICT Support,ICT Support,ICT Support,0.9977864,True
+"Hello, I am a new student. How do I pay for a hostel room? Any help will be appreciated.",Accommodation,Accommodation,Accommodation,0.99741554,True
+How many units can I register for in one semester?,Registration,Registration,Registration,0.99777883,True
+Can I apply for two programmes at the same time? Asante,Admissions,Admissions,Admissions,0.99760747,True
+When will the examination timetable be available? Kindly advise.,Examinations,Examinations,Examinations,0.997505,True
+"hey, i registered the wrong unit, how can i fix it? thank you",Registration,Registration,Registration,0.99789256,True
+Quick question: How do I get tutoring for SCS 701?,Academic Support,Academic Support,Academic Support,0.9978567,True
+Kindly help: Are there mentorship programmes for final year students? Any help will be appreciated.,Academic Support,Academic Support,Academic Support,0.9978707,True
+"hey, how do i download my fee statement? i have tried several times",Fees,Fees,Fees,0.99824345,True
+"Excuse me, I am a continuing first year student, how do I register? Asante.",Registration,Registration,Registration,0.9978403,True
+How do I apply for undergraduate studies with a diploma?,Admissions,Admissions,Admissions,0.9979431,True
+When will semester two results be released?,Examinations,Examinations,Examinations,0.9975502,True
+"Hi there, is there accommodation for students with disabilities? Kindly advise.",Accommodation,Accommodation,Accommodation,0.9972357,True
+"Hello, I am a new student. I paid through KCB but my balance has not changed. Thanks in advance.",Fees,Fees,Fees,0.99811757,True
+"Hi, my name is a student at Embu. Which browser works best with the eduroam? Thanks.",ICT Support,ICT Support,ICT Support,0.9976313,True
+Kindly help: How do I get a fee structure for Mathematics?,Fees,Fees,Fees,0.9981998,True
+Can I defer semester one because of financial problems?,Fees,Fees,Fees,0.9976253,True
+"hello, are there mentorship programmes for second year students",Academic Support,Academic Support,Academic Support,0.9977175,True
+Kindly help: Does the university offer counselling services? Thanks in advance.,Academic Support,Academic Support,Academic Support,0.9977685,True
+"Hello, how do I apply for a transfer to another campus?",Registration,Registration,Registration,0.9974982,True
+"Hello, I am a continuing first-year student, how do I register? Thanks.",Registration,Registration,Registration,0.9978581,True
+"hello, how do i get a registration confirmation slip? thanks in advance",Registration,Registration,Registration,0.9979818,True
+"Hello, what are the cluster subjects for Nursing?",Admissions,Admissions,Admissions,0.99749315,True
+"Excuse me, when does the January intake open?",Admissions,Admissions,Admissions,0.9975439,True
+Can I swap rooms with another student? Thanks.,Accommodation,Accommodation,Accommodation,0.9973834,True
+"Hi there, how do I print documents at the computer lab?",ICT Support,ICT Support,ICT Support,0.9975802,True
+"Good evening, can I change my supervisor?",Academic Support,Academic Support,Academic Support,0.9977308,True
+"Kindly help: I was placed by KUCCPS, what is the next step? Thanks in advance.",Admissions,Admissions,Admissions,0.9971783,True
+"Hi, I am a diploma student in Education. Can I defer my admission to the next intake?",Admissions,Admissions,Admissions,0.9978538,True
+How do I fill in the online application form? It is urgent.,Admissions,Admissions,Admissions,0.9976891,True
+Why is my fee balance different from the fee structure?,Fees,Fees,Fees,0.99812955,True
+"Hi, where can I get academic guidance? I have tried several times.",Academic Support,Academic Support,Academic Support,0.9979686,True
+"Dear admin, how can I add or drop a course unit?",Registration,Registration,Registration,0.9975318,True
+"Hello, I am a final year student. Which browser works best with the ERP system?",ICT Support,ICT Support,ICT Support,0.99758613,True
+"Hi, my fee statement shows a negative balance, what does it mean?",Fees,Fees,Fees,0.9982303,True
+Please I cannot download my exam card from the portal. Kindly advise.,Examinations,Examinations,Examinations,0.997672,True
+"Good evening, how do I apply for admission to the university?",Admissions,Admissions,Admissions,0.9978498,True
+how do i get tutoring for acc 110? please help,Academic Support,Academic Support,Academic Support,0.9978902,True
+"hi, how do i withdraw from the university? i have tried several times",Registration,Registration,Registration,0.99736124,True
+Where can I find past papers for BBM 205?,Academic Support,Academic Support,Academic Support,0.9978308,True
+quick question: how do i report a broken window or door in my room,Accommodation,Accommodation,Accommodation,0.9970867,True
+"Dear admin, what is the pass mark for COM 211?",Examinations,Examinations,Examinations,0.9973781,True
+"Hello, how do I apply for exemption from CSC 401?",Registration,Registration,Registration,0.99765944,True
+"Hi, my name is a student at Embu. When does registration for second semester open? Any help will be appreciated.",Registration,Registration,Registration,0.9978126,True
+"Hi, my name is a student at Embu. My marks for MAT 101 are missing from the portal.",Examinations,Examinations,Examinations,0.9975357,True
+I would like to know. How do I register for semester units? I need this today.,Registration,Registration,Registration,0.9978915,True
+"Dear admin, my marks for ECO 103 are missing from the portal. Any help will be appreciated.",Examinations,Examinations,Examinations,0.99746776,True
+"dear admin, how do i print documents at the computer lab? i have been waiting for days",ICT Support,ICT Support,ICT Support,0.99756074,True
+How do I apply for a retake of STA 204? I need this today.,Examinations,Examinations,Examinations,0.9974688,True
+"Hi, can I host visitors in the hostel? Kindly advise",Accommodation,Accommodation,Accommodation,0.99749774,True
+"Hello, I am a third year student. How do I access library databases for research? Any help will be appreciated.",Academic Support,Academic Support,Academic Support,0.9978454,True
+"Dear admin, how do I register for my project or thesis?",Registration,Registration,Registration,0.99784446,True
+Which browser works best with the e-learning platform?,ICT Support,ICT Support,ICT Support,0.997459,True
+Where can I use computers on campus? I have been waiting for days.,ICT Support,ICT Support,ICT Support,0.9975076,True
+How do I borrow books from the library? I have been waiting for days.,Academic Support,Academic Support,Academic Support,0.99767536,True
+"Good evening, how do I apply for a retake of NUR 310? Thank you.",Examinations,Examinations,Examinations,0.99746764,True
+"Good evening, how do I get a fee structure for Agriculture? Asante.",Fees,Fees,Fees,0.9982091,True
+"Good afternoon, what is the reporting date for new students? Thank you.",Admissions,Admissions,Admissions,0.9975224,True
+Quick question: How do I apply for a supplementary examination?,Examinations,Examinations,Examinations,0.997721,True
+I would like to know. Who is the head of department for Education?,Academic Support,Academic Support,Academic Support,0.9974444,True
+"Hi, I am a certificate student in Civil Engineering. Can I pay my fees in instalments? Asante.",Fees,Fees,Fees,0.99811816,True
+How do I get a recommendation letter from a lecturer? Any help will be appreciated.,Academic Support,Academic Support,Academic Support,0.9979602,True
+"Good afternoon, what are the self-sponsored admission requirements? I have tried several times.",Admissions,Admissions,Admissions,0.9978916,True
+"hello, how do i access online journals from my phone? thank you",ICT Support,ICT Support,ICT Support,0.99772686,True
+"hey, where will the bbm 205 exam be held",Examinations,Examinations,Examinations,0.99764025,True
+"Hello, I am a new student. How do I apply for university accommodation? Please help.",Accommodation,Accommodation,Accommodation,0.99744165,True
+"Excuse me, how do I report a hostel security issue?",Accommodation,Accommodation,Accommodation,0.997489,True
+"Good evening, how do I get my hostel deposit back? Thank you.",Accommodation,Accommodation,Accommodation,0.9974982,True
+when are supplementary exams held? please help,Examinations,Examinations,Examinations,0.9976829,True
+"Hello, what is the minimum KCSE grade for Agriculture? Kindly advise.",Admissions,Admissions,Admissions,0.9974383,True
+Do I need to pay before I can sit exams? Thank you.,Fees,Fees,Fees,0.9981458,True
+When will the examination timetable be available? I have tried several times.,Examinations,Examinations,Examinations,0.99747187,True
+I would like to know. How much is the postgraduate diploma tuition fee per semester? Any help will be appreciated.,Fees,Fees,Fees,0.9981914,True
+"Good morning, where can I get academic guidance? Thanks.",Academic Support,Academic Support,Academic Support,0.997954,True
+"Hi, I am a postgraduate diploma student in Agribusiness. Where can I get academic guidance?",Academic Support,Academic Support,Academic Support,0.99784243,True
+"Hi there, where can I find lecture notes for BBM 205? Please help.",Academic Support,Academic Support,Academic Support,0.99777895,True
+"Dear admin, I did not receive the verification code for my account.",ICT Support,ICT Support,ICT Support,0.9976476,True
+I would like to know. Can I apply with a foreign high school certificate?,Admissions,Admissions,Admissions,0.9978442,True
+"Good evening, how do I apply for a transfer to another campus? Thank you.",Registration,Registration,Registration,0.9975841,True
+"hello, my student number is not recognized by the eduroam",ICT Support,ICT Support,ICT Support,0.9976902,True
+"good afternoon, how do i resume studies after deferment? asante",Registration,Registration,Registration,0.99766856,True
+"Hi, I am a PhD student in Hospitality Management. How do I apply to be a teaching assistant? Asante.",Academic Support,Academic Support,Academic Support,0.99779,True
+"Hello, I am a second-year student. I cannot receive emails on my university account.",ICT Support,ICT Support,ICT Support,0.99755895,True
+Please are Kmaama hostels available for first year students? I have tried several times.,Accommodation,Accommodation,Accommodation,0.9965348,True
+"Hello, I am a fourth year student. I am a continuing final year student, how do I register? Please help.",Registration,Registration,Registration,0.9978465,True
+"good evening, where can i use computers on campus",ICT Support,ICT Support,ICT Support,0.9975345,True
+How do I apply for a transfer to another campus?,Registration,Registration,Registration,0.9974969,True
+i would like to know. how do i get a recommendation letter from a lecturer,Academic Support,Academic Support,Academic Support,0.99785787,True
+"Hello, I am a second-year student. What are the self-sponsored admission requirements? Thanks.",Admissions,Admissions,Admissions,0.99787104,True
+"Hey, where can I use computers on campus? Thanks in advance.",ICT Support,ICT Support,ICT Support,0.9974784,True
+How do I pay my tuition fees? I have been waiting for days,Fees,Fees,Fees,0.99811894,True
+"I have a clash between two exams, who do I talk to? It is urgent.",Examinations,Examinations,Examinations,0.997695,True
+How do I submit my research proposal for approval? Any help will be appreciated.,Academic Support,Academic Support,Academic Support,0.99800307,True
+Quick question: Can I apply with a foreign high school certificate? Asante.,Admissions,Admissions,Admissions,0.99784803,True
+How do I get academic accommodations for a medical condition? Thanks.,Academic Support,Academic Support,Academic Support,0.9976433,True
+"Hi, I am a certificate student in Procurement and Logistics. What documents are needed for reporting day?",Admissions,Admissions,Admissions,0.99745506,True
+When does the examination period begin? Kindly advise.,Examinations,Examinations,Examinations,0.9976708,True
+"Good evening, my account has been locked, how can I unlock it?",ICT Support,ICT Support,ICT Support,0.9975368,True
+"Hi, I am a postgraduate diploma student in Economics. How do I update my personal details on the portal? Please help.",Registration,Registration,Registration,0.9966792,True
+"Good morning, how much is the masters tuition fee per semester? Asante.",Fees,Fees,Fees,0.99815947,True
+"My application is stuck at 'pending', what does it mean? Kindly advise.",Admissions,Admissions,Admissions,0.9978904,True
+"Good evening, my student number is not recognized by the Moodle. Kindly advise.",ICT Support,ICT Support,ICT Support,0.9977597,True
+How do I get a result slip? Thnak you.,Examinations,Examinations,Examinations,0.9976186,True
+"Hello, I am a new student. Are evening or weekend classes available for Law?",Admissions,Admissions,Admissions,0.9976478,True
+"Hi, what time do the hostels close at night?",Accommodation,Accommodation,Accommodation,0.997474,True
+"Hi, where do I get the programme course outline? I have tried several times.",Registration,Registration,Registration,0.9943792,True
+I would like to know. Can I cook in my room?,Accommodation,Accommodation,Accommodation,0.9972524,True
+Why is my fee balance different from the fee structure? Asante.,Fees,Fees,Fees,0.998154,True
+Quick question: Is there a writing centre for students?,Academic Support,Academic Support,Academic Support,0.99772054,True
+"Excuse me, how do I register for NUR 310?",Registration,Registration,Registration,0.99789494,True
+"Excuse me, I paid through paybill but my balance has not changed. Please help.",Fees,Fees,Fees,0.9980165,True
+"Hi there, is there Wi-Fi in the hostels? It is urgent.",Accommodation,Accommodation,Accommodation,0.9973769,True
+"Hello, I am a third year student. I did not receive the verification code for my account.",ICT Support,ICT Support,ICT Support,0.9975399,True
+"hello, i am a new student. can i host visitors in the hostel? i have tried several times",Accommodation,Accommodation,Accommodation,0.9974847,True
+"Hey, how do I apply for a supplementary examination?",Examinations,Examinations,Examinations,0.9977087,True
+"Hi, I am a postgraduate diploma student in Business Administration. My fee statement shows a negative balance, what does it mean? It is urgent.",Fees,Fees,Fees,0.99821246,True
+Kindly help: How much is the rent for female hostels? I have tried several times.,Accommodation,Accommodation,Accommodation,0.9974727,True
+"Good evening, what is the penalty for damaging hostel property?",Accommodation,Accommodation,Accommodation,0.9974853,True
+I paid through cheque but my balance has not changed.,Fees,Fees,Fees,0.99811673,True
+Please how do I access online journals from my phone? Thank you.,ICT Support,ICT Support,ICT Support,0.9977189,True
+"Hello, I am a new student. Are there scholarships available for new students?",Admissions,Admissions,Admissions,0.9967386,True
+"Good evening, I cannot upload my assignment on the university email.",ICT Support,ICT Support,ICT Support,0.997589,True
+Are female hostels available for second-year students? Kindly advise,Accommodation,Accommodation,Accommodation,0.996897,True
+i would like to know. how do i defer semester one? any help will be appreciated,Registration,Registration,Registration,0.9977749,True
+"hi, my name is a student at embu. how do i find internship opportunities",Academic Support,Academic Support,Academic Support,0.9977925,True
+Kindly help: How much does university accommodation cost?,Accommodation,Accommodation,Accommodation,0.9973802,True
+Quick question: When will accommodation allocation be announced? Kindly advise.,Accommodation,Accommodation,Accommodation,0.99715614,True
+How do I join the class group for SCS 705?,Registration,Registration,Registration,0.997414,True
+"Good morning, where can I print my exam card? Thank you.",Examinations,Examinations,Examinations,0.99771786,True
+"Good morning, are evening or weekend classes available for Nursing?",Admissions,Admissions,Admissions,0.99761754,True
+How do I register for ACC 110?,Registration,Registration,Registration,0.9978896,True
+"Hi, I am a masters student in Civil Engineering. Which unit exams have been rescheduled?",Examinations,Examinations,Examinations,0.99764913,True
+"Hi, my name is a student at Embu. I paid the wrong amount, how do I get a reufnd?",Fees,Fees,Fees,0.9981838,True
+"Good afternoon, is there accommodation for students with disabilities? I need this today.",Accommodation,Accommodation,Accommodation,0.9972174,True
+"Good evening, how many units can I register for in one semester? Thank you.",Registration,Registration,Registration,0.9978003,True
+Which banks can I use to deposit fees? Thank you.,Fees,Fees,Fees,0.9979519,True
+My portal displays someone else's details. Kindly advise.,ICT Support,ICT Support,ICT Support,0.99745363,True
+"Hey, the Wi-Fi in the library is very slow. I have been waiting for days.",ICT Support,ICT Support,ICT Support,0.9975522,True
+i would like to know. when are the graduation lists released,Examinations,Examinations,Examinations,0.9975682,True
+"Hi there, are private hostels near campus available for final year students?",Accommodation,Accommodation,Accommodation,0.99742484,True
+Kindly help: How do I register for the research proposal unit? I have tried several times.,Registration,Registration,Registration,0.9979377,True
+I would like to know. Where can I print my exam card?,Examinations,Examinations,Examinations,0.9977289,True
+How do I request a provisional transcript? I have been waiting for days.,Examinations,Examinations,Examinations,0.9974026,True
+"Good morning, how do I get a receipt for the fees I paid?",Fees,Fees,Fees,0.9981394,True
+"Hi, I am a masters student in Business Administration. I paid twice by mistake, can I get a refund? I have tried several times.",Fees,Fees,Fees,0.9981713,True
+"Hello, I am a second-year student. How do I get a result slip? I have tried several times.",Examinations,Examinations,Examinations,0.99755245,True
+"Good evening, is there a penalty for late registration?",Registration,Registration,Registration,0.99767,True
+"Hi, my name is a student at Embu. When does the 2026/2027 intake open?",Admissions,Admissions,Admissions,0.99741215,True
+"Hi, what time does the COM 211 exam start? Asante.",Examinations,Examinations,Examinations,0.99772364,True
+"Good afternoon, are there hostel rooms available for students",Accommodation,Accommodation,Accommodation,0.997426,True
+"Good afternoon, how can I connect to the university Wi-Fi? Any help will be appreciated.",ICT Support,ICT Support,ICT Support,0.9976025,True
+"Hi there, where can I use computers on campus? Asante.",ICT Support,ICT Support,ICT Support,0.9975497,True
+"Hello, how do I apply through KUCCPS? Asante.",Admissions,Admissions,Admissions,0.99762756,True
+"Good morning, how do I apply to postpone my exams? I need this today.",Examinations,Examinations,Examinations,0.9977112,True
+"Hello, are there research grants for PhD students? It is urgent.",Academic Support,Academic Support,Academic Support,0.9978027,True
+Please is there a free Microsoft Office licence for students,ICT Support,ICT Support,ICT Support,0.9974796,True
+How do I apply for a transfer to another campus? Thank you.,Registration,Registration,Registration,0.9975568,True
+"good evening, i have forgotten my student portal password",ICT Support,ICT Support,ICT Support,0.99773705,True
+"Dear admin, I cannot see my course on the library portal.",ICT Support,ICT Support,ICT Support,0.99714977,True
+"Good morning, how do I get tutoring for SCS 701?",Academic Support,Academic Support,Academic Support,0.99787307,True
+"Excuse me, there is no water in the hostel, who should I tell?",Accommodation,Accommodation,Accommodation,0.9974481,True
+Who is the head of department for Statistics? Thanks.,Academic Support,Academic Support,Academic Support,0.99757415,True
+"Hello, how do I get a certificate of completion before graduation?",Academic Support,Academic Support,Academic Support,0.99749494,True
+"Hey, the ERP system is down, when will it be back? Kindly advise.",ICT Support,ICT Support,ICT Support,0.99733067,True
+Do I need to pay before I can sit exams? Asante.,Fees,Fees,Fees,0.99815494,True
+"Hello, I am a new student. When are supplementary exams held?",Examinations,Examinations,Examinations,0.99769765,True
+"Good afternoon, how do I get the admission number for a new student?",Admissions,Admissions,Admissions,0.99784696,True
+"Hey, what are the hostel rules and regulations? Thanks.",Accommodation,Accommodation,Accommodation,0.99744475,True
+"Hi, can a postgraduate student get a room",Accommodation,Accommodation,Accommodation,0.9972779,True
+"Hi there, how do I apply for recognition of prior learning?",Admissions,Admissions,Admissions,0.99776244,True
+"I was placed by KUCCPS, what is the next step? I need this today.",Admissions,Admissions,Admissions,0.99717295,True
+How do I join a study group for Information Technology? Asante.,Academic Support,Academic Support,Academic Support,0.9979752,True
+"Dear admin, can I pay part of the fees and register for units? Thanks.",Fees,Fees,Fees,0.9982303,True
+I would like to know. Do you offer Statistics as a postgraduate diploma programme? Asante.,Admissions,Admissions,Admissions,0.9976519,True
+"Good afternoon, I paid through paybill but my balance has not changed. Asante.",Fees,Fees,Fees,0.99808025,True
+"Good evening, how do I defend my project or thesis? I have tried several times.",Examinations,Examinations,Examinations,0.99743795,True
+Please are evening or weekend classes available for Civil Engineering? Thanks.,Admissions,Admissions,Admissions,0.9974999,True
+"Hello, I paid through sponsor but my balance has not changed. Thanks in advance.",Fees,Fees,Fees,0.9981007,True
+I would like to know. Can I get a hostel as a self-sponsored student? It is urgent.,Accommodation,Accommodation,Accommodation,0.99746704,True
+How do I register for semester units?,Registration,Registration,Registration,0.9978769,True
+"Hey, how much is the masters tuition fee per semester?",Fees,Fees,Fees,0.99815494,True
+"hello, how do i apply for a fee waiver",Fees,Fees,Fees,0.9981741,True
+Quick question: I cannot download my exam card from the portal. I have been waiting for days.,Examinations,Examinations,Examinations,0.997693,True
+How do I request a fee payment extension? I need this today.,Fees,Fees,Fees,0.9981831,True
+"Dear admin, how do I get a registration confirmation slip? I have tried several times.",Registration,Registration,Registration,0.9979917,True
+I would like to know. How can I get an extension on my assignment deadline?,Academic Support,Academic Support,Academic Support,0.99761426,True
+"Hello, I am a new student. How do I pay graduation fees using bank deposit? Thanks.",Fees,Fees,Fees,0.99811816,True
+Where can I get assistance with my research project?,Academic Support,Academic Support,Academic Support,0.9979353,True
+Quick question: Is there a free Microsoft Office licence for students? Thanks.,ICT Support,ICT Support,ICT Support,0.99757737,True
+"Hey, the Wi-Fi in the hostels is not working. I have tried several times.",ICT Support,ICT Support,ICT Support,0.9913463,True
+"Good evening, what documents are needed for reporting day? Please help.",Admissions,Admissions,Admissions,0.9970673,True
+Please I need help choosing my course units. I have tried several times.,Academic Support,Academic Support,Academic Support,0.9978041,True
+"Hey, what happens if I lose my student ID before an exam? It is urgent.",Examinations,Examinations,Examinations,0.99768543,True
+"Hello, how do I register for semester units? I need this today.",Registration,Registration,Registration,0.9979126,True
+"Good afternoon, can I change my supervisor? Please help.",Academic Support,Academic Support,Academic Support,0.997846,True
+Please how do I get an academic transcript?,Examinations,Examinations,Examinations,0.997547,True
+When will my thesis examiners' report be ready? Thanks,Examinations,Examinations,Examinations,0.9974726,True
+"dear admin, can i change my course after receiving admission? i have been waiting for days",Admissions,Admissions,Admissions,0.9978029,True
+"Good evening, I failed BIT 302, what are my options? Thank you.",Academic Support,Academic Support,Academic Support,0.9976146,True
+"Hello, I am a new student. What is the pass mark for STA 204? Thanks.",Examinations,Examinations,Examinations,0.99717605,True
+"Hello, I am a final year student. How do I register for the research proposal unit? Thanks.",Registration,Registration,Registration,0.99790466,True
+"Hi, I am a diploma student in Pharmacy. What is the caution money refund procedure? Thank you.",Fees,Fees,Fees,0.9981336,True
+Kindly help: How do I apply for a bursary from the university?,Fees,Fees,Fees,0.9980154,True
+"Hello, I am a third year student. Which campuses offer Agriculture? Thank you.",Admissions,Admissions,Admissions,0.9974159,True
+"Excuse me, I paid through sponsor but my balance has not changed. Thanks.",Fees,Fees,Fees,0.99814034,True
+"Hello, I am a fourth year student. How do I apply for a bursary from the university? Thanks in advnace.",Fees,Fees,Fees,0.9979777,True
+"Hi, my name is a student at Embu. Where can I get help with data analysis for my project? Thanks.",Academic Support,Academic Support,Academic Support,0.9980008,True
+"Hello, I cannot see my course on the ERP system.",ICT Support,ICT Support,ICT Support,0.9973916,True
+"Hi, my name is a student at Embu. Do you offer Education as a masters programme? I need this today.",Admissions,Admissions,Admissions,0.9976618,True
+"hello, i am a third year student. which clubs can i join on campus",Academic Support,Academic Support,Academic Support,0.9975268,True
+How do I join online classes on Wi-Fi? Thank you.,ICT Support,ICT Support,ICT Support,0.9976109,True
+How do I get help with APA referencing? Thanks.,Academic Support,Academic Support,Academic Support,0.9977582,True
+"Good afternoon, what are the requirements for undergraduate admission?",Admissions,Admissions,Admissions,0.99784815,True
+"Good evening, how do I update my personal details on the portal? Any help will be appreciated.",Registration,Registration,Registration,0.99681216,True
+"Hello, are there workshops on research methods? I need this today.",Academic Support,Academic Support,Academic Support,0.9980354,True
+"Excuse me, my roommate is causing problems, who can I talk to? Asante.",Accommodation,Accommodation,Accommodation,0.99710613,True
+"hi, i am a phd student in agribusiness. how can i add or drop a course unit",Registration,Registration,Registration,0.997195,True
+How do I contact my lecturer for ACC 110?,Academic Support,Academic Support,Academic Support,0.99786156,True
+Please my laptop cannot connect to the university network. Please help.,ICT Support,ICT Support,ICT Support,0.99763167,True
+"Hello, I am a fourth year student. I failed ACC 110, what are my options?",Academic Support,Academic Support,Academic Support,0.9940474,True
+"My fee statement shows a negative balance, what does it mean? I have been waiting for days",Fees,Fees,Fees,0.9982126,True
+Quick question: What happens if I do not clear my fees? It is urgent.,Fees,Fees,Fees,0.9982389,True
+"dear admin, how can i add or drop a course unit? i need this today",Registration,Registration,Registration,0.9975337,True
+"Hello, how do I get a fee clearance form? Any help will be appreciated.",Fees,Fees,Fees,0.99828476,True
+"Dear admin, how do I contact my academic advisor?",Academic Support,Academic Support,Academic Support,0.9980326,True
+Can I apply for two programmes at the same time? Thanks in advance.,Admissions,Admissions,Admissions,0.99764085,True
+"Dear admin, my laptop cannot connect to the university network. I have tried several times.",ICT Support,ICT Support,ICT Support,0.997621,True
+Where do I get the programme course outline? I have been waiting for days.,Registration,Registration,Registration,0.9818573,True
+"Good afternoon, are there hostel rooms available for students? Thanks in advance",Accommodation,Accommodation,Accommodation,0.99740595,True
+What is the grading system used by the university? It is urgent,Examinations,Examinations,Examinations,0.99746287,True
+"Hey, are there hostel rooms available for students?",Accommodation,Accommodation,Accommodation,0.99741554,True
+Please what are the self-sponsored admission requirements? It is urgent.,Admissions,Admissions,Admissions,0.9978326,True
+Where can I find lecture notes for COM 211?,Academic Support,Academic Support,Academic Support,0.9976915,True
+"Hello, my application is stuck at 'pending', what does it mean? Please help.",Admissions,Admissions,Admissions,0.99786633,True
+When are the graduation lists released? Kindly advise.,Examinations,Examinations,Examinations,0.9975527,True
+"I was placed by KUCCPS, what is the next step? Thank you.",Admissions,Admissions,Admissions,0.9972645,True
+How do I get a receipt for the fees I paid? Kindly advise.,Fees,Fees,Fees,0.9981444,True
+Can I pay part of the fees and register for units?,Fees,Fees,Fees,0.9982153,True
+"Hey, how do I get the admission number for a new student?",Admissions,Admissions,Admissions,0.99783933,True
+"Hey, can I register late for this semester? Kindly advise.",Registration,Registration,Registration,0.99777335,True
+How do I get a recommendation letter from a lecturer?,Academic Support,Academic Support,Academic Support,0.9979225,True
+"Hi there, what is the caution money refund procedure? Thanks in advance.",Fees,Fees,Fees,0.99815303,True
+"Hello, I am a third year student. Is accommodation available during the holidays? Thanks.",Accommodation,Accommodation,Accommodation,0.9971722,True
+"Hi, I am a certificate student in Nursing. How do I request a fee payment extension? Asante.",Fees,Fees,Fees,0.99814785,True
+"Hello, I am a new student. How do I download my fee statement? I need this today.",Fees,Fees,Fees,0.9982217,True
+why is the eduroam so slow today? thanks,ICT Support,ICT Support,ICT Support,0.9974057,True
+The student portal keeps showing an error. Thank you.,ICT Support,ICT Support,ICT Support,0.9977107,True
+I would like to know. I keep getting logged out of the university email. It is urgent.,ICT Support,ICT Support,ICT Support,0.9977314,True
+How do I apply to postpone my exams? Asante.,Examinations,Examinations,Examinations,0.9977035,True
+Why is the Google Classroom so slow today?,ICT Support,ICT Support,ICT Support,0.99756914,True
+How do I submit my research proposal for approval? It is urgent.,Academic Support,Academic Support,Academic Support,0.9979894,True
+"Hi there, I was told NUR 310 is full, what should I do?",Registration,Registration,Registration,0.9976422,True
+Please where can I get help with data analysis for my project? It is urgent.,Academic Support,Academic Support,Academic Support,0.99803776,True
+"Hello, how do I find internship opportunities? I need this today",Academic Support,Academic Support,Academic Support,0.9978855,True
+How do I get an academic transcript? Thanks.,Examinations,Examinations,Examinations,0.997552,True
+when is the deadline for paying fees? i need this today,Fees,Fees,Fees,0.99811953,True
+"Hello, how do I apply for admission to the university? I have tried several times.",Admissions,Admissions,Admissions,0.9978466,True
+How do I apply for a certificate confirming completion of my studies?,Academic Support,Academic Support,Admissions,0.98483,False
+Do I need to pay before I can sit exams? I have tried several times.,Fees,Fees,Fees,0.99815804,True
+"Hello, what items am I allowed to bring into the hostel? I have been waiting for days",Accommodation,Accommodation,Accommodation,0.9975479,True
+"Hi, my name is a student at Embu. My room has no electricity, who should I report to? Thanks in advance.",Accommodation,Accommodation,Accommodation,0.9973909,True
+How do I pay fees from outside Kenya? It is urgent.,Fees,Fees,Fees,0.9981578,True
+"Excuse me, how do I contact my academic advisor? Any help will be appreciated.",Academic Support,Academic Support,Academic Support,0.9980679,True
+"Hi, are there scholarships available for new students? I have been waiting for days.",Admissions,Admissions,Admissions,0.9966653,True
+"Hi, my name is a student at Embu. Do I need to clear fees before registering?",Registration,Registration,Registration,0.99654263,True
+"Good morning, how do I change from Architecture to a different programme?",Registration,Registration,Registration,0.99579597,True
+"hello, how can i add or drop a course unit? thanks",Registration,Registration,Registration,0.9976234,True
+"Good morning, how do I request a fee payment extension? I need this today.",Fees,Fees,Fees,0.9981698,True
+i cannot see my course on the erp system,ICT Support,ICT Support,ICT Support,0.99711907,True
+"Good afternoon, how do I access olnine journals from my phone? Thank you.",ICT Support,ICT Support,ICT Support,0.99772817,True
+"Excuse me, the Wi-Fi in the hostels is not working. Any help will be appreciated.",ICT Support,ICT Support,ICT Support,0.9899984,True
+"Hello, I am a second-year student. Does the university offer counselling services? It is urgent.",Academic Support,Academic Support,Academic Support,0.9977437,True
+I would like to know. How much does university accommodation cost?,Accommodation,Accommodation,Accommodation,0.99737984,True
+Please how can I get an extension on my assignment deadline?,Academic Support,Academic Support,Academic Support,0.9977469,True
+How much is the rent for male hostels? I have been waiting for days.,Accommodation,Accommodation,Accommodation,0.9974728,True
+"Hi, when is the deadline for paying fees? Asante.",Fees,Fees,Fees,0.998195,True
+"Good morning, I need a fee clearance for graduation. Asante.",Fees,Fees,Fees,0.9982272,True
+"hi, i am a postgraduate diploma student in environmental science. what are the hostel rules and regulations? kindly advise",Accommodation,Accommodation,Accommodation,0.9974734,True
+Quick question: Do I need to clear fees before registering? It is urgent.,Registration,Registration,Registration,0.99726677,True
+"Excuse me, I paid the wrong amount, how do I get a refund? I have been waiting for days.",Fees,Fees,Fees,0.998198,True
+"good morning, what is the caution money refund procedure",Fees,Fees,Fees,0.9981401,True
+Quick question: Is there a penalty for late fee payment? I need this today.,Fees,Fees,Fees,0.9981786,True
+When will the examination timetable be available? I need this today.,Examinations,Examinations,Examinations,0.9975683,True
+"Hi, my name is a student at Embu. Where is the accommodation office located? Please help.",Accommodation,Accommodation,Accommodation,0.9974245,True
+"Good morning, how do I resume studies after deferment? I need this today.",Registration,Registration,Registration,0.99776256,True
+"Hello, how do I clear my browser cache for the portal?",ICT Support,ICT Support,ICT Support,0.9976839,True
+Where can I get help with data analysis for my project?,Academic Support,Academic Support,Academic Support,0.9979966,True
+"Hello, I am a first-year student. Where can I get assistance with my research project? Asante.",Academic Support,Academic Support,Academic Support,0.99797803,True
+"hello, can i do an online exam from home",Examinations,Examinations,Examinations,0.9976792,True
+"Good morning, can I sit an exam if my fees are not cleared? Asante.",Examinations,Examinations,Examinations,0.9976762,True
+"Hi, my name is a student at Embu. When are supplementary exams held? Thank you.",Examinations,Examinations,Examinations,0.9976961,True
+quick question: how do i access library databases for research? kindly advise,Academic Support,Academic Support,Academic Support,0.9978775,True
+"Good evening, is it safe to live in private hostels around the campus? Thanks.",Accommodation,Accommodation,Accommodation,0.9974477,True
+"Excuse me, where can I get assistance with my research project? Asante.",Academic Support,Academic Support,Academic Support,0.9979533,True
+Quick question: What is the minimum KCSE grade for Economics?,Admissions,Admissions,Admissions,0.9973079,True
+"Hi, I am a masters student in Nursing. My roommate is causing problems, who can I talk to? It is urgent.",Accommodation,Accommodation,Accommodation,0.9969393,True
+My HELB money has not been credited to my account.,Fees,Fees,Fees,0.99787307,True
+"Good afternoon, how do I apply for industrial attachment?",Registration,Registration,Registration,0.99768245,True
+Please do I need to clear fees before registering? Asante.,Registration,Registration,Registration,0.9971295,True
+How do I access library databases for research? Thanks.,Academic Support,Academic Support,Academic Support,0.99782073,True
+How do I contact my academic advisor? Thanks in advance.,Academic Support,Academic Support,Academic Support,0.9980691,True
+Quick question: How do I change from Pharmacy to a different programme? I have been waiting for days.,Registration,Registration,Registration,0.99666303,True
+"Hello, I am a second year student. How do I withdraw from the university? Any help will be appreciated.",Registration,Registration,Registration,0.99750984,True
+"Dear admin, how do I get my class timetable? Thank you.",Registration,Registration,Registration,0.9976503,True
+"Hello, do I need to clear fees before registering?",Registration,Registration,Registration,0.99728644,True
+"Dear admin, what is the remedial fee for Procurement and Logistics",Fees,Fees,Fees,0.99795616,True
+"Hello, I am a new student. I think my account was hacked, what should I do?",ICT Support,ICT Support,ICT Support,0.9976417,True
+"Good morning, is it safe to live in private hostels around the campus?",Accommodation,Accommodation,Accommodation,0.9974382,True
+I would like to know. The Wi-Fi in the library is very slow. Asante.,ICT Support,ICT Support,ICT Support,0.9976162,True
+"Dear admin, how do I get a certificate of completion before graduation? Thanks.",Academic Support,Academic Support,Academic Support,0.9975212,True
+How do I apply for industrial attachment?,Registration,Registration,Registration,0.99759716,True
+Quick question: Is there a free Microsoft Office licence for students? It is urgent.,ICT Support,ICT Support,ICT Support,0.99756217,True
+"Good afternoon, how do I print documents at the computer lab? I have been waiting for days.",ICT Support,ICT Support,ICT Support,0.9975788,True
+i would like to know. how do i apply for a transfer to another campus? it is urgent,Registration,Registration,Registration,0.9974017,True
+"Hi, my name is a student at Embu. What is the medical fee for Biochemistry? Any help will be appreciated.",Fees,Fees,Fees,0.9980635,True
+"Hi, my name is a student at Embu. Can I swap rooms with antoher student?",Accommodation,Accommodation,Accommodation,0.9973673,True
+What is the penalty for missing a CAT?,Examinations,Examinations,Examinations,0.9972836,True
+"Hello, can I cook in my room? I have been waiting for days.",Accommodation,Accommodation,Accommodation,0.99724555,True
+"Hi, are there workshops on research methods?",Academic Support,Academic Support,Academic Support,0.9978849,True
+"Dear admin, my room has no electricity, who should I report to? I have been waiting for days.",Accommodation,Accommodation,Accommodation,0.997357,True
+"Hi, how do I vacate the hostel at the end of first semester?",Accommodation,Accommodation,Accommodation,0.99754745,True
+"Hey, can I defer my admission to the next intake? It is urgent.",Admissions,Admissions,Admissions,0.9978568,True
+"Dear admin, how do I get a result slip? Please help.",Examinations,Examinations,Examinations,0.9975926,True
+Quick question: How do I get help with APA referencing? I have tried several times.,Academic Support,Academic Support,Academic Support,0.9978242,True
+Is there a writing centre for students? Any help will be appreciated,Academic Support,Academic Support,Academic Support,0.99762875,True
+how do i get a result slip? please help,Examinations,Examinations,Examinations,0.99764985,True
+"Hi, my name is a student at Embu. Where can I find lecture notes for MAT 101?",Academic Support,Academic Support,Academic Support,0.9977137,True
+are there research grants for undergraduate students? thanks in advance,Academic Support,Academic Support,Academic Support,0.99758506,True
+"Hi, I am a postgraduate diploma student in Biochemistry. Are there extra charges for caution money? Please help.",Fees,Fees,Fees,0.99807537,True
+"Hey, how do I get the admission number for a new student? Thanks.",Admissions,Admissions,Admissions,0.9978325,True
+I would like to know. Can I do an online exam from home? I have tried several times.,Examinations,Examinations,Examinations,0.9977048,True
+Do I need an interview to join Hospitality Management? Please help.,Admissions,Admissions,Admissions,0.9977297,True
+"Hi, my name is a student at Embu. Which unit exams have been rescheduled? Thanks.",Examinations,Examinations,Examinations,0.9976914,True
+How do I contact my lecturer for BIT 302?,Academic Support,Academic Support,Academic Support,0.9978599,True
+"Dear admin, my lecturer has not responded to my email, what should I do? Thanks in advance.",Academic Support,Academic Support,Academic Support,0.9977824,True
+Please how can I get my examination results? Thanks in advance.,Examinations,Examinations,Examinations,0.99770606,True
+"Hello, why is the e-learning platform so slow today? Kindly advise.",ICT Support,ICT Support,ICT Support,0.99715316,True
+The student portal keeps showing an error. I have tried several times.,ICT Support,ICT Support,ICT Support,0.99774915,True
+"Dear admin, when is the deadline for paying fees?",Fees,Fees,Fees,0.9981477,True
+"good morning, what is the reporting date for new students? asante",Admissions,Admissions,Admissions,0.9974649,True
+"hi, i am a masters student in agribusiness. i cannot see my course on the wi-fi. i need this today",ICT Support,ICT Support,ICT Support,0.9976555,True
+I would like to know. Why is the student portal so slow today?,ICT Support,ICT Support,ICT Support,0.9975955,True
+"Kindly help: I am a continuing second year student, how do I register? Thank you.",Registration,Registration,Registration,0.9978529,True
+"Dear admin, how do I apply for a fee waiver? Thanks in advance.",Fees,Fees,Fees,0.99814665,True
+How do I get an academic transcript? Any help will be appreciated.,Examinations,Examinations,Examinations,0.99751425,True
+"Hey, how do I get a fee clearance form?",Fees,Fees,Fees,0.9982736,True
+Can mature-age candidates apply for Pharmacy?,Admissions,Admissions,Admissions,0.9975957,True
+Can I get a list of recommended private hostels near campus? Thank you.,Accommodation,Accommodation,Accommodation,0.99743384,True
+"Hi, how do I apply for exemption from BIT 302",Registration,Registration,Registration,0.99749595,True
+How do I withdraw my application? Any help will be appreciated.,Admissions,Admissions,Admissions,0.9978807,True
+Kindly help: Can I swap rooms with another student? I have been waiting for days.,Accommodation,Accommodation,Accommodation,0.99734443,True
+I paid for accommodation but I was not allocated a room. Any help will be appreciated,Accommodation,Accommodation,Accommodation,0.9972568,True
+How do I accept my admission offer?,Admissions,Admissions,Admissions,0.9977463,True
+I keep getting logged out of the Moodle.,ICT Support,ICT Support,ICT Support,0.9976763,True
+I would like to know. What documents are needed for reporting day?,Admissions,Admissions,Admissions,0.9973207,True
+How do I apply for readmission? Thank you.,Registration,Registration,Registration,0.9974554,True
+The Wi-Fi in the library is very slow. Thanks.,ICT Support,ICT Support,ICT Support,0.99748397,True
+"Hi, what is the caution money refund procedure? Any help will be appreciated.",Fees,Fees,Fees,0.99817467,True
+"Hello, I am a third year student. Is there accommodation for students with disabilities? I need this today.",Accommodation,Accommodation,Accommodation,0.9972516,True
+"Excuse me, how do I register for a unit from another department? Kindly advise.",Registration,Registration,Registration,0.99788314,True
+"Dear admin, how do I find internship opportunities? Asante.",Academic Support,Academic Support,Academic Support,0.99790335,True
+I would like to know. I keep getting logged out of the exam card portal.,ICT Support,ICT Support,ICT Support,0.9976646,True
+"Excuse me, my hostel application has not been approved.",Accommodation,Accommodation,Accommodation,0.99749714,True
+"hi, my name is a student at embu. i paid twice by mistake, can i get a refund? it is urgent",Fees,Fees,Fees,0.99819106,True
+"Hi, my name is a student at Embu. Where do I collect my room keys? Thank you.",Accommodation,Accommodation,Accommodation,0.9973018,True
+"hello, i am a second-year student. how do i contact my academic advisor? thanks in advance",Academic Support,Academic Support,Academic Support,0.99807113,True
+"Good afternoon, how do I resume studies after deferment?",Registration,Registration,Registration,0.9976921,True
+"Hi, why is the ERP system so slow today? Asante",ICT Support,ICT Support,ICT Support,0.99705017,True
+"Good afternoon, can I change my hostel room? Thanks.",Accommodation,Accommodation,Accommodation,0.9974989,True
+"Good morning, when does the examination period begin?",Examinations,Examinations,Examinations,0.9977101,True
+"Good morning, my laptop cannot connect to the university network.",ICT Support,ICT Support,ICT Support,0.9975575,True
+"I registered the wrong unit, how can I fix it? Kindly advise.",Registration,Registration,Registration,0.997872,True
+How do I access online journals from my phone?,ICT Support,ICT Support,ICT Support,0.9976846,True
+"Quick quesiton: I registered the wrong unit, how can I fix it? Thanks in advance.",Registration,Registration,Registration,0.9978771,True
+"Hi, I am a certificate student in Education. When does the examination period begin? It is urgent.",Examinations,Examinations,Examinations,0.9976109,True
+What is the reporting date for new students? Asante.,Admissions,Admissions,Admissions,0.9975673,True
+"Hi there, how can I check my outstanding fee balance? I have tried several times.",Fees,Fees,Fees,0.99817467,True
+How can I check my outstanding fee balance? Thank you.,Fees,Fees,Fees,0.99817574,True
+"Hey, can I get a list of recommended private hostels near campus? Asante.",Accommodation,Accommodation,Accommodation,0.99745256,True
+"good morning, how do i resume studies after deferment? please help",Registration,Registration,Registration,0.99770737,True
+"Hello, I am a new student. Can I apply with a foreign high school certificate? I have been waiting for days.",Admissions,Admissions,Admissions,0.99790287,True
+"Hello, I am a new student. How do I get the admission number for a new student?",Admissions,Admissions,Admissions,0.99785125,True
+Please is accommodation available during the holidays? I have tried several times.,Accommodation,Accommodation,Accommodation,0.997051,True
+"hi there, when are supplementary exams held? i have been waiting for days",Examinations,Examinations,Examinations,0.9976199,True
+Quick question: How do I download my fee statement?,Fees,Fees,Fees,0.99822754,True
+I cannot upload my assignment on the Google Classroom.,ICT Support,ICT Support,ICT Support,0.9976178,True
+"Hey, how many students share a room in private hostels near campus? It is urgent.",Accommodation,Accommodation,Accommodation,0.99748045,True
+"I was locked out of the online exam, what should I do? I have tried several times.",Examinations,Examinations,Examinations,0.99764,True
+"Kindly help: My roommate is causing problems, who can I talk to?",Accommodation,Accommodation,Accommodation,0.99717987,True
+How do I access library databases for research? I need this today.,Academic Support,Academic Support,Academic Support,0.99784076,True
+quick question: when will first semester results be released,Examinations,Examinations,Examinations,0.9976291,True
+"Hello, how do I get my hostel deposit back?",Accommodation,Accommodation,Accommodation,0.9974745,True
+"Hi, can I extend my stay in the hostel after exams? I have been waiting for days.",Accommodation,Accommodation,Accommodation,0.99746525,True
+"Dear admin, how do I access online journals from my phone?",ICT Support,ICT Support,ICT Support,0.997727,True
+"Hello, how do I clear my browser cache for the portal? I have been waiting for days.",ICT Support,ICT Support,ICT Support,0.99768627,True
+"Hello, I am a final year student. Can I sit an exam if my fees are not cleared? I have tried several times.",Examinations,Examinations,Examinations,0.9976375,True
+I paid through Equity Bank but my balance has not changed. Asante,Fees,Fees,Fees,0.9980148,True
+"Excuse me, how do I apply to postpone my exams? Thanks.",Examinations,Examinations,Examinations,0.99766916,True
+"hello, i am a first-year student. when does the august intake open",Admissions,Admissions,Admissions,0.99761677,True
+"Hi, I am a diploma student in Statistics. Where can I print my exam card? Thanks.",Examinations,Examinations,Examinations,0.99770916,True
+"hi, i am a certificate student in hospitality management. i cannot receive emails on my university account",ICT Support,ICT Support,ICT Support,0.9975618,True
+How many students share a room in single rooms?,Accommodation,Accommodation,Accommodation,0.99732023,True
+When is the deadline for applications? Thank you.,Admissions,Admissions,Admissions,0.99788135,True
+"Hi, how do I report a broken window or door in my room? I have been waiting for days.",Accommodation,Accommodation,Accommodation,0.9972783,True
+"Hi there, I think my NUR 310 result is wrong, how do I appeal?",Examinations,Examinations,Examinations,0.9975672,True
+Kindly help: I have forgotten my student portal password. I need this today.,ICT Support,ICT Support,ICT Support,0.9977431,True
+"Hi, how do I download my fee statement? Kindly advise.",Fees,Fees,Fees,0.9982374,True
+I would like to know. Are there hostel rooms available for students?,Accommodation,Accommodation,Accommodation,0.99743265,True
+Can I apply for two programmes at the same time? Kindly advise.,Admissions,Admissions,Admissions,0.997612,True
+what is the re-sit fee for information technology? please help,Fees,Fees,Fees,0.9978243,True
+"Hi, my name is a student at Embu. I have not received my admission letter, what should I do? It is urgent.",Admissions,Admissions,Admissions,0.99781287,True
+"Hello, I am a first-year student. When will admission letters be released? I have been waiting for days.",Admissions,Admissions,Admissions,0.99786025,True
+Is there an orientation for first-year students? Thanks.,Admissions,Admissions,Admissions,0.9975672,True
+"Hi, my name is a student at Embu. How do I get an academic transcript? Any help will be appreciated.",Examinations,Examinations,Examinations,0.9974788,True
+"Hi, my name is a student at Embu. How do I download my fee statement? Thanks.",Fees,Fees,Fees,0.9982162,True
+"Hello, can I defer semester one because of financial problems?",Fees,Fees,Fees,0.99775213,True
+Please how do I download my fee statement?,Fees,Fees,Fees,0.9982381,True
+Quick question: How do I get a fee structure for Nursing? Thank you.,Fees,Fees,Fees,0.9982077,True
+I would like to know. What is the penalty for missing a CAT?,Examinations,Examinations,Examinations,0.99712294,True
+"Hello, how do I apply for university accommodation? Kinldy advise.",Accommodation,Accommodation,Accommodation,0.9974515,True
+Quick question: When are the graduation lists released? Any help will be appreciated.,Examinations,Examinations,Examinations,0.9975655,True
+"Good afternoon, I registered the wrong unit, how can I fix it? I need this today.",Registration,Registration,Registration,0.99787915,True
+"Hi, I am a diploma student in Community Development. I cannot see my course on the university email. Thank you.",ICT Support,ICT Support,ICT Support,0.9975026,True
+How do I apply for off-campus accommodation approval? I need this today.,Accommodation,Accommodation,Accommodation,0.9974427,True
+"Hi there, when will my thesis examiners' rpeort be ready? Any help will be appreciated.",Examinations,Examinations,Examinations,0.9973629,True
+"Hello, I am a second year student. How do I register for the research proposal unit? I have tried several times.",Registration,Registration,Registration,0.9979086,True
+"Hi, I am a postgraduate diploma student in Civil Engineering. My application is stuck at 'pending', what does it mean? Kindly advise.",Admissions,Admissions,Admissions,0.99788624,True
+Kindly help: How do I report a broken window or door in my room? Asante.,Accommodation,Accommodation,Accommodation,0.99726737,True
+"Hello, I am a new student. What are the pre-requisites for CSC 401? Please help.",Registration,Registration,Registration,0.9967789,True
+Who approves my unit registration? Thank you.,Registration,Registration,Registration,0.99792767,True
+"Hello, I am a new student. How do I get my username for the eduroam? Any help will be appreciated.",ICT Support,ICT Support,ICT Support,0.9977842,True
+"Good morning, I registered the wrong unit, how can I fix it? Asnate.",Registration,Registration,Registration,0.9978669,True
+How do I apply for a retake of BIT 302? I have tried several times.,Examinations,Examinations,Examinations,0.99743277,True
+Where will the ECO 103 exam be held? Kindly advise.,Examinations,Examinations,Examinations,0.9976834,True
+"Excuse me, the Wi-Fi in the hostels is not working. I have tried several times.",ICT Support,ICT Support,ICT Support,0.99151176,True
+"hi, my name is a student at embu. when will the first year timetable be published",Examinations,Examinations,Examinations,0.99729925,True
+"Good morning, I am overwhelmed with stress from school, who can I talk to? Thanks in advance.",Academic Support,Academic Support,Academic Support,0.99784684,True
+"Hello, how do I defer semester two? Kindly advise.",Registration,Registration,Registration,0.9977633,True
+"Excuse me, why is my fee balance different from the fee structure? Asante.",Fees,Fees,Fees,0.9981415,True
+"Hello, I am a continuing first year student, how do I register? I need this today",Registration,Registration,Registration,0.99788374,True
+"good evening, where can i find lecture notes for nur 310? asante",Academic Support,Academic Support,Academic Support,0.99780077,True
+I would like to know. How do I register for my project or thesis? Thanks in advance.,Registration,Registration,Registration,0.9978472,True
+"Hey, where can I get academic guidance?",Academic Support,Academic Support,Academic Support,0.9979139,True
+"Good evening, how do I apply for a supplementary examination? Any help will be appreciated.",Examinations,Examinations,Examinations,0.99772745,True
+When will the first year timetable be published? Kindly advise.,Examinations,Examinations,Examinations,0.9973334,True
+"Hi, I am a masters student in Economics. What happens if I do not clear my fees? Any help will be appreciated.",Fees,Fees,Fees,0.99817383,True
+I would like to know. What is the pass mark for ACC 110?,Examinations,Examinations,Examinations,0.9971179,True
+"Hello, how do I register for semester units? It is urgent.",Registration,Registration,Registration,0.99791414,True
+"good morning, how do i get tutoring for bit 302",Academic Support,Academic Support,Academic Support,0.99784994,True
+"Hello, can I get a list of recommended private hostels near campus? I have tried several times.",Accommodation,Accommodation,Accommodation,0.99743146,True
+"Good evening, what are the pre-requisites for COM 211? It is urgent.",Registration,Registration,Registration,0.99680907,True
+"Hi, I am a certificate student in Civil Engineering. Do you offer Architecture as a postgraduate diploma programme? Thanks in advance",Admissions,Admissions,Admissions,0.99768543,True
+"Good morning, can I change my hostel room? Any help will be appreciated.",Accommodation,Accommodation,Accommodation,0.99748504,True
+Kindly help: How do I get my class timetable? Asante.,Registration,Registration,Registration,0.9976266,True
+Who is the head of department for Computer Science?,Academic Support,Academic Support,Academic Support,0.99748576,True
+"Hello, what time does the library open?",Academic Support,Academic Support,Academic Support,0.99708706,True
+"Hi, my name is a student at Embu. How do I get tutoring for ECO 103",Academic Support,Academic Support,Academic Support,0.9978695,True
+"Hi, my name is a student at Embu. I paid twice by mistake, can I get a refund? Any help will be appreciated",Fees,Fees,Fees,0.9981804,True
+"Hello, what is the caution money refund procedure? Thank you.",Fees,Fees,Fees,0.99816066,True
+"Good morning, how do I report a hostel security issue?",Accommodation,Accommodation,Accommodation,0.9974739,True
+"hello, i am a first-year student. how do i vacate the hostel at the end of this semester? i have tried several times",Accommodation,Accommodation,Accommodation,0.9975405,True
+"good afternoon, i cannot download my exam card from the portal",Examinations,Examinations,Examinations,0.99765944,True
+Kindly help: How are the final grades calculated? Please help.,Examinations,Examinations,Examinations,0.9975351,True
+"Good evening, where can I find past papers for SCS 705? I have tried several times.",Academic Support,Academic Support,Academic Support,0.99790025,True
+"Good morning, where can I get career guidance? Any help will be appreciated.",Academic Support,Academic Support,Academic Support,0.99785113,True
+"Hello, is accommodation available during the holidays? Thank you.",Accommodation,Accommodation,Accommodation,0.9970897,True
+I need help choosing my course units.,Academic Support,Academic Support,Academic Support,0.99767905,True
+"Hello, I am a final year student. I cannot see my course on the univesrity email.",ICT Support,ICT Support,ICT Support,0.99739,True
+When will the first-year timetable be published? Asante.,Examinations,Examinations,Examinations,0.99732983,True
+"I registered the wrong unit, how can I fix it? I have tried several times.",Registration,Registration,Registration,0.99788445,True
+"Hello, I am a first year student. How do I book an appointment with the registrar's office?",Academic Support,Academic Support,Academic Support,0.99750406,True
+"Hello, which banks can I use to deposit fees?",Fees,Fees,Fees,0.9980622,True
+How do I apply for exemption from MAT 101? I need this today.,Registration,Registration,Registration,0.99770004,True
+"Good evening, how do I request a provisional transcript? Asante.",Examinations,Examinations,Examinations,0.9975321,True
+Why can I not see STA 204 on my registration list? I have been waiting for days.,Registration,Registration,Registration,0.99788,True
+"Hi, I am a PhD student in Computer Science. The portal says my registration is pending approval. I have been waiting for days.",Registration,Registration,Registration,0.9977837,True
+"hi, my name is a student at embu. can i cook in my room? any help will be appreciated",Accommodation,Accommodation,Accommodation,0.9971904,True
+Please my portal shows that I have not registered for my units.,Registration,Registration,Registration,0.9976605,True
+"Hello, how do I set up two-factor authentication on my account? I have been waiting for days.",ICT Support,ICT Support,ICT Support,0.99767846,True
+"good evening, i cannot see my course on the microsoft teams",ICT Support,ICT Support,ICT Support,0.9971679,True
+"Hello, I am a new student. Are there extra charges for caution money?",Fees,Fees,Fees,0.9980994,True
+"Hi, my name is a student at Embu. What is the re-sit fee for Biochemistry? Please help.",Fees,Fees,Fees,0.9979102,True
+"Hi, my name is a student at Embu. How do I register for a unit from another department? Thanks in advance.",Registration,Registration,Registration,0.9978902,True
+"Hello, I lost my student ID, how do I replace it? Kindly advise.",Registration,Registration,Registration,0.99782735,True
+"Dear admin, I cannot upload my assignment on the Microsoft Teams. Kindly advise.",ICT Support,ICT Support,ICT Support,0.99718,True
+"Hello, I am a final year student. How many units can I register for in one semester? I have been waiting for days",Registration,Registration,Registration,0.99783736,True
+"Hey, are evening or weekend classes available for Medicine?",Admissions,Admissions,Admissions,0.9975405,True
+How do I register for EDU 120? It is urgent.,Registration,Registration,Registration,0.99790823,True
+"hi, how do i apply for a supplementary examination? asante",Examinations,Examinations,Examinations,0.99772257,True
+"Dear admin, I have forgotten my student portal password. I need this today.",ICT Support,ICT Support,ICT Support,0.9977391,True
+i paid through kcb but my balance has not changed. it is urgent,Fees,Fees,Fees,0.9980525,True
+"Hello, what is the penalty for missing a CAT? It is urgent.",Examinations,Examinations,Examinations,0.9974497,True
+"Hello, when will accommodation allocation be announced? I need this today.",Accommodation,Accommodation,Accommodation,0.99725795,True
+"Good afternoon, the Wi-Fi is down, when will it be back? I have been waiting for days.",ICT Support,ICT Support,ICT Support,0.9975527,True
+How do I vacate the hostel at the end of first semester? I have tried several times.,Accommodation,Accommodation,Accommodation,0.9975625,True
+"Hi, my name is a student at Embu. How do I apply for admission to the university?",Admissions,Admissions,Admissions,0.9978156,True
+"Good morning, how do I clear my browser cache for the portal? Any help will be appreciated.",ICT Support,ICT Support,ICT Support,0.9976815,True
+Why can I not see BIT 302 on my registration list?,Registration,Registration,Registration,0.99782926,True
+What is the university paybill number? Thank you.,Fees,Fees,Fees,0.99801046,True
+I would like to know. Can I defer my admission to the next intake?,Admissions,Admissions,Admissions,0.9978855,True
+"Hello, can I extend my stay in the hostel after exams? Asante.",Accommodation,Accommodation,Accommodation,0.9974788,True
+"Hi, I am a postgraduate diploma student in Medicine. How do I join a study group for Civil Engineering?",Academic Support,Academic Support,Academic Support,0.99792874,True
+"Hi there, how do I apply to be a teaching assistant? Asante.",Academic Support,Academic Support,Academic Support,0.9977976,True
+How do I apply for a supplementary examination? Thanks.,Examinations,Examinations,Examinations,0.9976926,True
+"Hello, I am a new student. My fee payment is not reflecting on the student portal.",Fees,Fees,Fees,0.99813026,True
+"Excuse me, I cannot see my course on the eduroam.",ICT Support,ICT Support,ICT Support,0.9975604,True
+Please I cannot log into my student portal. Asante.,ICT Support,ICT Support,ICT Support,0.9977118,True
+Is there a free Microsoft Office licence for studetns?,ICT Support,ICT Support,ICT Support,0.99754995,True
+When does registration for third semester open? I have tried several times.,Registration,Registration,Registration,0.9977367,True
+"Hi there, how do I withdraw my application? Any help will be appreciated.",Admissions,Admissions,Admissions,0.99774504,True
+"hello, i am a new student. i cannot download my exam card from the portal",Examinations,Examinations,Examinations,0.9976695,True
+"Hi there, I was told SCS 705 is full, what should I do?",Registration,Registration,Registration,0.99770063,True
+How do I update my personal details on the portal? It is urgent.,Registration,Registration,Registration,0.9964551,True
+"Excuse me, how are the final grades calculated?",Examinations,Examinations,Examinations,0.9975387,True
+"Hi, how much is the rent for single rooms? Please help.",Accommodation,Accommodation,Accommodation,0.9972505,True
+How do I get a fee structure for Procurement and Logistics? Asante.,Fees,Fees,Fees,0.99813336,True
+"Good afternoon, the ERP system shows a loading screen that never ends. Please help.",ICT Support,ICT Support,ICT Support,0.9973086,True
+"Hey, I cannot see my course on the eduroam.",ICT Support,ICT Support,ICT Support,0.997601,True
+"Dear admin, how do I register for my project or thesis? I need this today.",Registration,Registration,Registration,0.9978696,True
+"Excuse me, where will the NUR 310 exam be held? I need this today.",Examinations,Examinations,Examinations,0.9976962,True
+"Good morning, how do I pay my tuition fees? Please help.",Fees,Fees,Fees,0.9980671,True
+"Hello, what time does the library open? I have tried several times.",Academic Support,Academic Support,Academic Support,0.99734026,True
+"Hello, I am a first-year student. What is the penalty for damaging hostel property? Please help.",Accommodation,Accommodation,Accommodation,0.99742585,True
+"Good afternoon, how do I download my fee statement?",Fees,Fees,Fees,0.99821377,True
+Kindly help: How do I request a fee payment extension? Asante.,Fees,Fees,Fees,0.9981926,True
+How do I update my personal details on the portal? Asante.,Registration,Registration,Registration,0.99652475,True
+"Hi, what is the caution money refund procedure? Kindly advise.",Fees,Fees,Fees,0.99815816,True
+"Hello, how do I join the class group for ACC 110? It is urgent.",Registration,Registration,Registration,0.9975942,True
+"Hello, I am a first-year student. I keep getting logged out of the library portal. Thanks in advance.",ICT Support,ICT Support,ICT Support,0.997767,True
+"hi, can i pay part of the fees and register for units? please help",Fees,Fees,Fees,0.998228,True
+"Hello, I am a first-year student. I am overwhelmed with stress from school, who can I talk to?",Academic Support,Academic Support,Academic Support,0.99784684,True
+I have forgotten my student portal password. I need this today.,ICT Support,ICT Support,ICT Support,0.9977198,True
+Where do I collect my room keys? Thank you.,Accommodation,Accommodation,Accommodation,0.9973036,True
+My marks for STA 204 are missing from the portal. Kindly advise.,Examinations,Examinations,Examinations,0.9975102,True
+How do I vacate the hostel at the end of this semester? It is urgent.,Accommodation,Accommodation,Accommodation,0.997546,True
+"Hey, how do I get a result slip?",Examinations,Examinations,Examinations,0.99759287,True
+"Hello, I am a new student. My room has no electricity, who should I report to? Thanks in advance.",Accommodation,Accommodation,Accommodation,0.9974118,True
+"Excuse me, can I do an online exam from home? Thanks in advance.",Examinations,Examinations,Examinations,0.9976792,True
+"Good morning, how can I get my examination results? I need this today.",Examinations,Examinations,Examinations,0.9977151,True
+"Hi, my name is a student at Embu. Where can I get career guidance? I have been waiting for days.",Academic Support,Academic Support,Academic Support,0.9979023,True
+"Hello, I am a third year student. Where do I get the programme course outline? I have tried several times.",Registration,Registration,Registration,0.99524313,True
+What is the university paybill number? I have tried several times.,Fees,Fees,Fees,0.9979943,True
+"Good evening, where is the ICT help desk located? Any help will be appreciated.",ICT Support,ICT Support,ICT Support,0.996834,True
+Quick question: How do I apply for a transfer to another campus?,Registration,Registration,Registration,0.99751925,True
+"Good morning, how long does the Mathematics programme take?",Admissions,Admissions,Admissions,0.9973003,True
+Please my student number is not recognized by the ERP system. I need this today.,ICT Support,ICT Support,ICT Support,0.9976418,True
+How do I register for my project or thesis? Thanks in avdance.,Registration,Registration,Registration,0.99784863,True
+"Hello, how do I apply to postpone my exams? I have tried several times.",Examinations,Examinations,Examinations,0.9977118,True
+Kindly help: Are there workshops on research methods?,Academic Support,Academic Support,Academic Support,0.99797875,True
+Kindly help: How can I confirm that my admission is genuine? Please help.,Admissions,Admissions,Admissions,0.9978848,True
